@@ -1,7 +1,7 @@
 # Paper Square Fighters: strona gry
 
 Landing page, polityka prywatności, regulamin, usuwanie konta i kontakt, po angielsku i po polsku.
-Statyczny HTML bez zależności: `build.mjs` składa strony z `src/` do `dist/`, a Vercel wdraża każdy push na `main`.
+Statyczny HTML bez zależności: `build.mjs` składa strony z `src/` do `dist/`.
 
 | Strona | EN | PL |
 |---|---|---|
@@ -11,7 +11,7 @@ Statyczny HTML bez zależności: `build.mjs` składa strony z `src/` do `dist/`,
 | Usuwanie konta | `/delete-account` | `/pl/delete-account` |
 | Kontakt | `/contact` | `/pl/contact` |
 
-## Zmienne środowiskowe (Vercel → Settings → Environment Variables)
+## Dane wydawcy (`.env`, poza gitem)
 
 | Nazwa | Wartość |
 |---|---|
@@ -20,16 +20,22 @@ Statyczny HTML bez zależności: `build.mjs` składa strony z `src/` do `dist/`,
 | `LEGAL_CONTACT_EMAIL` | e-mail kontaktowy |
 | `ADMOB_PUBLISHER_ID` | `pub-…` z AdMob; dopiero z nią powstaje `/app-ads.txt` |
 
-Bez trzech pierwszych build na Vercelu się nie uda. Zmiana wartości wymaga nowego wdrożenia.
+Bez trzech pierwszych build się nie uda. Wartości ze spacjami wpisuj w cudzysłowie.
 
-## Własna domena
+## Wdrożenie
 
-Dodaj ją w Vercel → Settings → Domains i zrób redeploy: adresy kanoniczne biorą się z domeny produkcyjnej projektu.
-Tę samą domenę wpisz jako stronę dewelopera w Google Play, bo tam AdMob szuka `app-ads.txt`.
+Strona stoi na VPS gry pod `https://paperfighters.com`. Z repo gry, w Git Bash:
+
+```bash
+PSF_VPS=root@adres deploy/deploy.sh site
+```
+
+Skrypt buduje to repo i podmienia pliki na serwerze. Nagłówki i adresy bez `.html` ustawia `deploy/caddy/Caddyfile`
+w repo gry. Tę samą domenę wpisz jako stronę dewelopera w Google Play, bo tam AdMob szuka `app-ads.txt`.
 
 ## Podgląd lokalny
 
-`node build.mjs`, potem dowolny serwer plików na `dist/`.
+`npm run build`, potem dowolny serwer plików na `dist/`.
 
 Gdy gra zaczyna zapisywać nowe dane albo wysyłać je do nowej usługi, popraw `src/legal.mjs` w obu językach
 i datę `EFFECTIVE` w `build.mjs`.
