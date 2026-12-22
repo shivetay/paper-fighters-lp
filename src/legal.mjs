@@ -1,0 +1,354 @@
+// Treść stron prawnych. Każda funkcja dostaje dane wydawcy i zwraca HTML; EN i PL muszą mówić to samo.
+// Opis danych odpowiada temu, co zapisuje serwer gry (repo paper-square-fighters, docs/02-architektura.md, „Konta”).
+
+export const legal = {
+  en: {
+    privacy: {
+      title: 'Privacy Policy',
+      body: ({ name, address, email, date }) => `
+<p class="meta">Effective date: ${date}</p>
+<p>This policy explains what data the mobile game Paper Square Fighters (“the game”) and this website process, why, and what you can do about it.</p>
+<div class="short">
+<p><strong>In short.</strong> You play without registering. We do not ask for your real name, email address, phone number, contacts or location. We store a random account ID, your nickname and your results. You can delete your account in the game at any time.</p>
+</div>
+
+<h2>1. Who is responsible for your data</h2>
+<p>The data controller is ${name}, ${address}, Poland. Contact for privacy matters: ${email}.</p>
+
+<h2>2. What we process and why</h2>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Data</th><th scope="col">Purpose</th><th scope="col">Legal basis (GDPR)</th></tr></thead>
+<tbody>
+<tr><td>Random account identifier created by the game. It is not a hardware or advertising ID.</td><td>Signing you in and keeping your progress</td><td>Contract, Art. 6(1)(b)</td></tr>
+<tr><td>Nickname, avatar number, date of your last nickname change</td><td>Showing you to opponents and in rankings</td><td>Contract, Art. 6(1)(b)</td></tr>
+<tr><td>Ranking points, wins, times of recent ranked matches against the same opponent, in-game limits</td><td>Rankings, matches and preventing point farming</td><td>Contract, Art. 6(1)(b); legitimate interest in fair play, Art. 6(1)(f)</td></tr>
+<tr><td>Groups you create or join, their names, group results and tournaments</td><td>Playing with friends</td><td>Contract, Art. 6(1)(b)</td></tr>
+<tr><td>Times and number of your taps during a match</td><td>Deciding the result and detecting cheating</td><td>Contract, Art. 6(1)(b); legitimate interest in fair play, Art. 6(1)(f)</td></tr>
+<tr><td>Google account identifier, only if you choose “Connect Google”</td><td>Recovering your profile on another phone</td><td>Contract, Art. 6(1)(b)</td></tr>
+<tr><td>IP address and technical connection data</td><td>Running and securing the server and this website</td><td>Legitimate interest in security, Art. 6(1)(f)</td></tr>
+<tr><td>What you write to us by email</td><td>Answering you</td><td>Legitimate interest in handling requests, Art. 6(1)(f)</td></tr>
+</tbody></table></div>
+<p>When you connect Google, the game sends our server a sign-in token from Google. The token may contain your email address, name and photo. We use it only to verify the account and store only the Google account identifier.</p>
+<p>Providing this data is voluntary, but online play does not work without an account identifier. Offline training needs no account.</p>
+
+<h2>3. What other players see</h2>
+<p>Other players see your nickname, avatar, points, wins and match results. Members of your groups also see that you belong to the group. Do not put personal data in your nickname or group names. Other players never see your Google identifier.</p>
+
+<h2>4. Advertising</h2>
+<p>The version distributed in the store does not show ads at the moment. Test builds show Google test ads. We plan to use Google AdMob, and this section describes how it will work once ads are on.</p>
+<ul>
+<li>We will request <strong>non-personalised ads</strong> only, which are not based on your past behaviour.</li>
+<li>Google may still process your IP address, device identifiers, approximate location derived from the IP address, ad interactions and diagnostic data, to deliver and measure ads and prevent fraud.</li>
+<li>Where the law requires it, including in the European Economic Area, the United Kingdom and Switzerland, the game will ask for your consent before loading ads. The basis is your consent, Art. 6(1)(a). You will be able to change your choice in the game settings.</li>
+<li>Ads will not appear during a match.</li>
+</ul>
+<p>More: <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>5. Who receives the data</h2>
+<ul>
+<li><strong>Hostinger</strong>: hosting of the game server, located in the European Union (Lithuania).</li>
+<li><strong>Google</strong>: app distribution through Google Play, optional Google sign-in and, once enabled, ads.</li>
+<li><strong>Vercel</strong>: hosting of this website.</li>
+<li>Public authorities, where the law requires it.</li>
+</ul>
+<p>We do not sell your data. Google and Vercel may process data outside the European Economic Area, including in the United States, on the basis of the safeguards provided for in the GDPR, such as the EU–US Data Privacy Framework or standard contractual clauses.</p>
+
+<h2>6. How long we keep it</h2>
+<ul>
+<li>Account data and results: until you delete the account. The game ranking is reset once a year.</li>
+<li>Technical logs: for as long as needed to run and secure the server.</li>
+<li>Emails: for as long as needed to handle your request and to show that we did.</li>
+</ul>
+<p>Uninstalling the game does not delete your account on the server. See <a href="/delete-account">how to delete your account</a>.</p>
+
+<h2>7. Data on your phone</h2>
+<p>The game keeps your account identifier in the secure storage of your phone and your sound, vibration and avatar settings in the app’s memory. You remove them by uninstalling the game or clearing its data.</p>
+
+<h2>8. Your rights</h2>
+<p>You can ask for access to your data, a copy, correction, deletion, restriction of processing or transfer, and you can object to processing based on legitimate interest. You can withdraw consent at any time, which does not affect earlier processing. Write to ${email} and include your nickname. We reply within one month.</p>
+<p>You can also complain to your data protection authority. In Poland this is the President of the Personal Data Protection Office (<a href="https://uodo.gov.pl/en">uodo.gov.pl</a>).</p>
+
+<h2>9. Children</h2>
+<p>The game is intended for people aged 13 or older and is not directed at children. If you believe a younger child has given us data, write to us and we will delete it. Where local law requires a parent’s consent for a teenager’s data, a parent or guardian should give it.</p>
+
+<h2>10. Automated decisions</h2>
+<p>The server automatically decides match results and may withhold points from a match with tapping that looks automated. These decisions only affect the game and have no legal or similarly significant effect on you. If you think it was a mistake, write to us.</p>
+
+<h2>11. This website</h2>
+<p>The website uses no cookies, analytics or advertising. The hosting provider processes IP addresses in order to deliver the pages.</p>
+
+<h2>12. Changes</h2>
+<p>We publish changes on this page with a new effective date. If a change is significant, we will also announce it in the game or in the store.</p>`,
+    },
+    terms: {
+      title: 'Terms of Service',
+      body: ({ name, address, email, date }) => `
+<p class="meta">Effective date: ${date}</p>
+
+<h2>1. General</h2>
+<p>These terms govern the use of the mobile game Paper Square Fighters (“the game”), provided by ${name}, ${address}, Poland, contact: ${email}. By starting to play online you accept these terms. How we handle data is described in the <a href="/privacy">Privacy Policy</a>.</p>
+
+<h2>2. What we provide</h2>
+<p>The game offers short one-on-one matches online, matches against bots, offline training, rankings, groups and group tournaments. The game is free to play.</p>
+<p>You need a phone or tablet with a supported system version, as shown in the store, and an internet connection for online play. Your operator may charge you for data transfer.</p>
+
+<h2>3. Age</h2>
+<p>The game is intended for people aged 13 or older. If you are a minor, play with the consent of a parent or guardian.</p>
+
+<h2>4. Your account</h2>
+<ul>
+<li>An account is created automatically when you first play online. The agreement on using the online features begins then.</li>
+<li>If you have not connected a Google account, uninstalling the game or clearing its data may mean losing access to your profile.</li>
+<li>You can end the agreement at any time by <a href="/delete-account">deleting your account</a>. Deletion is permanent.</li>
+</ul>
+
+<h2>5. Fair play</h2>
+<p>You may not:</p>
+<ul>
+<li>use auto-clickers, bots or modified versions of the game, or interfere with communication with the server;</li>
+<li>arrange match results or use several accounts to gain ranking points;</li>
+<li>exploit bugs to gain an advantage;</li>
+<li>use nicknames or group names that are unlawful, offensive or hateful, impersonate others or contain personal data;</li>
+<li>provide any other unlawful content or disrupt the game for others.</li>
+</ul>
+<p>Depending on how serious the violation is, we may change a nickname or group name, withhold or remove ranking points, or suspend or delete an account. If you disagree, write to us and we will review the decision.</p>
+
+<h2>6. Virtual content</h2>
+<p>Points, energy, avatars and other items in the game have no monetary value and cannot be exchanged for money. The ranking is reset once a year.</p>
+
+<h2>7. Ads and purchases</h2>
+<p>The game may show ads outside matches. The game does not currently offer purchases. If we introduce them, the price and terms will be shown before you buy, and we will update these terms.</p>
+
+<h2>8. Availability and changes</h2>
+<p>We are still developing the game. We may change its rules, balance and content, and take the servers offline for maintenance. If we decide to shut down the online features, we will announce it in advance on this website or in the game.</p>
+
+<h2>9. Copyright</h2>
+<p>The rights to the game, its name and graphics belong to the provider or its licensors. You may use the game for personal, non-commercial purposes. You may record and share your gameplay.</p>
+
+<h2>10. Complaints</h2>
+<p>Send complaints to ${email}. Describe the problem and include your nickname. We reply within 14 days. Consumers may also use out-of-court dispute resolution; information is available from the Polish Office of Competition and Consumer Protection (<a href="https://uokik.gov.pl/">uokik.gov.pl</a>).</p>
+
+<h2>11. Final provisions</h2>
+<p>These terms are governed by Polish law. They do not limit the rights you have as a consumer under mandatory provisions, including those of the country where you live. We publish changes to these terms on this page with a new effective date. If you do not accept a change, you can delete your account.</p>`,
+    },
+    'delete-account': {
+      title: 'Delete your account and data',
+      body: ({ email }) => `
+<p>This page explains how to delete your Paper Square Fighters account and the data linked to it.</p>
+
+<h2>In the game</h2>
+<ol>
+<li>Open Paper Square Fighters.</li>
+<li>Go to <strong>Settings</strong> and choose <strong>Delete account</strong>.</li>
+<li>Confirm twice.</li>
+</ol>
+<p>The account is deleted immediately and cannot be restored.</p>
+
+<h2>If you have already uninstalled the game</h2>
+<p><strong>Your profile was connected to Google:</strong> install the game again, choose “Connect Google” in your profile, switch to the saved profile and delete the account as described above.</p>
+<p><strong>It was not connected:</strong> write to ${email} with the subject “Delete account” and include your nickname, exactly as it appears in the game.</p>
+<p>We do not know players’ email addresses, so we need to make sure nobody deletes someone else’s account. We wait 14 days from your request. If nobody plays on the account during that time, we delete it, no later than 30 days after the request.</p>
+
+<h2>What is deleted</h2>
+<ul>
+<li>your account identifier, nickname and avatar,</li>
+<li>the link to your Google account,</li>
+<li>ranking points, wins and match history used by the ranking,</li>
+<li>your membership of groups, with your group points and tournament results.</li>
+</ul>
+<p>If you own a group, another member becomes its owner. A group with no members left is deleted.</p>
+
+<h2>What may remain</h2>
+<p>Technical server logs, kept for as long as needed to run and secure the server, and our email exchange about your request. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
+
+<h2>Deleting only some of your data</h2>
+<p>To have only part of your data deleted, for example your group membership, leave the group in the game or write to ${email}.</p>`,
+    },
+    contact: {
+      title: 'Contact',
+      body: ({ name, address, email }) => `
+<dl>
+<dt>Publisher</dt><dd>${name}</dd>
+<dt>Address</dt><dd>${address}, Poland</dd>
+<dt>Email</dt><dd>${email}</dd>
+</dl>
+<p>If you are writing about your account, include your nickname. We reply within 14 days.</p>
+<p>Want to delete your account? You can do it yourself in the game: <a href="/delete-account">see how</a>.</p>`,
+    },
+  },
+
+  pl: {
+    privacy: {
+      title: 'Polityka prywatności',
+      body: ({ name, address, email, date }) => `
+<p class="meta">Obowiązuje od: ${date}</p>
+<p>Ta polityka wyjaśnia, jakie dane przetwarzają gra mobilna Paper Square Fighters („gra”) i ta strona, po co to robią i co możesz z tym zrobić.</p>
+<div class="short">
+<p><strong>W skrócie.</strong> Grasz bez rejestracji. Nie prosimy o imię i nazwisko, e-mail, numer telefonu, kontakty ani lokalizację. Zapisujemy losowy identyfikator konta, nick i wyniki. Konto usuniesz w grze w każdej chwili.</p>
+</div>
+
+<h2>1. Kto odpowiada za dane</h2>
+<p>Administratorem danych jest ${name}, ${address}. Kontakt w sprawach prywatności: ${email}.</p>
+
+<h2>2. Co przetwarzamy i po co</h2>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Dane</th><th scope="col">Cel</th><th scope="col">Podstawa (RODO)</th></tr></thead>
+<tbody>
+<tr><td>Losowy identyfikator konta utworzony przez grę. Nie jest to identyfikator sprzętowy ani reklamowy.</td><td>Logowanie i zachowanie postępów</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
+<tr><td>Nick, numer awatara, data ostatniej zmiany nicku</td><td>Pokazanie Cię rywalom i w rankingach</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
+<tr><td>Punkty rankingu, wygrane, czas ostatnich meczów rankingowych z tym samym rywalem, limity w grze</td><td>Rankingi, mecze i ochrona przed nabijaniem punktów</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: uczciwa gra, art. 6 ust. 1 lit. f</td></tr>
+<tr><td>Grupy, które zakładasz lub do których dołączasz, ich nazwy, wyniki i turnieje</td><td>Gra ze znajomymi</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
+<tr><td>Czas i liczba tapnięć w trakcie meczu</td><td>Ustalenie wyniku i wykrywanie oszustw</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: uczciwa gra, art. 6 ust. 1 lit. f</td></tr>
+<tr><td>Identyfikator konta Google, tylko gdy wybierzesz „Connect Google”</td><td>Odzyskanie profilu na innym telefonie</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
+<tr><td>Adres IP i techniczne dane połączenia</td><td>Działanie i bezpieczeństwo serwera oraz tej strony</td><td>Uzasadniony interes: bezpieczeństwo, art. 6 ust. 1 lit. f</td></tr>
+<tr><td>Treść e-maili, które do nas wysyłasz</td><td>Odpowiedź na wiadomość</td><td>Uzasadniony interes: obsługa zgłoszeń, art. 6 ust. 1 lit. f</td></tr>
+</tbody></table></div>
+<p>Gdy łączysz konto Google, gra wysyła na nasz serwer token logowania od Google. Token może zawierać Twój e-mail, imię i nazwisko oraz zdjęcie. Używamy go tylko do sprawdzenia konta, a zapisujemy wyłącznie identyfikator konta Google.</p>
+<p>Podanie danych jest dobrowolne, ale gra online nie działa bez identyfikatora konta. Trening offline nie wymaga konta.</p>
+
+<h2>3. Co widzą inni gracze</h2>
+<p>Inni gracze widzą Twój nick, awatar, punkty, wygrane i wyniki meczów. Członkowie Twoich grup widzą też, że do nich należysz. Nie wpisuj danych osobowych w nicku ani w nazwach grup. Identyfikatora Google inni gracze nie widzą nigdy.</p>
+
+<h2>4. Reklamy</h2>
+<p>Wersja ze sklepu nie pokazuje obecnie reklam. Wersje testowe pokazują reklamy testowe Google. Planujemy korzystać z Google AdMob, a ta sekcja opisuje, jak to będzie działać po włączeniu reklam.</p>
+<ul>
+<li>Będziemy prosić tylko o <strong>reklamy niespersonalizowane</strong>, czyli takie, których nie dobiera się na podstawie Twoich wcześniejszych zachowań.</li>
+<li>Google może mimo to przetwarzać adres IP, identyfikatory urządzenia, przybliżoną lokalizację ustaloną z adresu IP, interakcje z reklamami i dane diagnostyczne, żeby wyświetlać i mierzyć reklamy oraz zapobiegać nadużyciom.</li>
+<li>Tam, gdzie wymaga tego prawo, w tym w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii, gra zapyta o zgodę przed wczytaniem reklam. Podstawą jest Twoja zgoda, art. 6 ust. 1 lit. a. Wybór zmienisz w ustawieniach gry.</li>
+<li>Reklam nie będzie w trakcie meczu.</li>
+</ul>
+<p>Więcej: <a href="https://policies.google.com/technologies/partner-sites?hl=pl">jak Google używa informacji z aplikacji korzystających z jego usług</a> i <a href="https://policies.google.com/privacy?hl=pl">Polityka prywatności Google</a>.</p>
+
+<h2>5. Kto otrzymuje dane</h2>
+<ul>
+<li><strong>Hostinger</strong>: hosting serwera gry, który znajduje się w Unii Europejskiej (Litwa).</li>
+<li><strong>Google</strong>: dystrybucja przez Google Play, opcjonalne logowanie Google, a po włączeniu także reklamy.</li>
+<li><strong>Vercel</strong>: hosting tej strony.</li>
+<li>Organy publiczne, gdy wymaga tego prawo.</li>
+</ul>
+<p>Nie sprzedajemy danych. Google i Vercel mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym, w tym w USA, z zabezpieczeniami przewidzianymi w RODO, takimi jak Ramy ochrony danych UE–USA albo standardowe klauzule umowne.</p>
+
+<h2>6. Jak długo przechowujemy dane</h2>
+<ul>
+<li>Dane konta i wyniki: do usunięcia konta. Ranking gry zerujemy raz w roku.</li>
+<li>Logi techniczne: tak długo, jak są potrzebne do działania i bezpieczeństwa serwera.</li>
+<li>E-maile: tak długo, jak wymaga tego obsługa zgłoszenia i wykazanie, że je załatwiliśmy.</li>
+</ul>
+<p>Odinstalowanie gry nie usuwa konta z serwera. Zobacz, <a href="/pl/delete-account">jak usunąć konto</a>.</p>
+
+<h2>7. Dane w telefonie</h2>
+<p>Gra trzyma identyfikator konta w bezpiecznym magazynie telefonu, a ustawienia dźwięku, wibracji i awatara w pamięci aplikacji. Usuniesz je, odinstalowując grę albo czyszcząc jej dane.</p>
+
+<h2>8. Twoje prawa</h2>
+<p>Możesz żądać dostępu do danych, ich kopii, sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia, a także sprzeciwić się przetwarzaniu opartemu na uzasadnionym interesie. Zgodę możesz wycofać w każdej chwili, co nie wpływa na wcześniejsze przetwarzanie. Napisz na ${email} i podaj swój nick. Odpowiadamy w ciągu miesiąca.</p>
+<p>Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl/">uodo.gov.pl</a>).</p>
+
+<h2>9. Dzieci</h2>
+<p>Gra jest przeznaczona dla osób od 13 lat i nie jest skierowana do dzieci. Jeśli uważasz, że dane przekazało nam młodsze dziecko, napisz, a je usuniemy. Tam, gdzie prawo wymaga zgody rodzica na przetwarzanie danych nastolatka, powinien ją wyrazić rodzic lub opiekun.</p>
+
+<h2>10. Decyzje automatyczne</h2>
+<p>Serwer automatycznie rozstrzyga mecze i może nie przyznać punktów za mecz, w którym tapnięcia wyglądają na automatyczne. Te decyzje dotyczą tylko gry i nie mają dla Ciebie skutków prawnych ani podobnie istotnych. Jeśli uważasz, że to pomyłka, napisz do nas.</p>
+
+<h2>11. Ta strona</h2>
+<p>Strona nie używa plików cookie, analityki ani reklam. Dostawca hostingu przetwarza adresy IP, żeby ją wyświetlić.</p>
+
+<h2>12. Zmiany</h2>
+<p>Zmiany publikujemy na tej stronie z nową datą. O istotnych zmianach poinformujemy też w grze albo w sklepie.</p>`,
+    },
+    terms: {
+      title: 'Regulamin',
+      body: ({ name, address, email, date }) => `
+<p class="meta">Obowiązuje od: ${date}</p>
+
+<h2>1. Postanowienia ogólne</h2>
+<p>Regulamin określa zasady korzystania z gry mobilnej Paper Square Fighters („gra”). Usługodawcą jest ${name}, ${address}, kontakt: ${email}. Rozpoczynając grę online, akceptujesz regulamin. Sposób przetwarzania danych opisuje <a href="/pl/privacy">Polityka prywatności</a>.</p>
+
+<h2>2. Co udostępniamy</h2>
+<p>Gra oferuje krótkie pojedynki online, mecze z botami, trening offline, rankingi, grupy i turnieje w grupach. Gra jest bezpłatna.</p>
+<p>Potrzebujesz telefonu lub tabletu z obsługiwaną wersją systemu, podaną w sklepie, a do gry online także internetu. Operator może naliczyć opłaty za transmisję danych.</p>
+
+<h2>3. Wiek</h2>
+<p>Gra jest przeznaczona dla osób od 13 lat. Jeśli nie masz 18 lat, graj za zgodą rodzica lub opiekuna.</p>
+
+<h2>4. Konto</h2>
+<ul>
+<li>Konto powstaje automatycznie przy pierwszej grze online. Wtedy zawierasz umowę o korzystanie z funkcji online.</li>
+<li>Jeśli nie połączysz konta Google, odinstalowanie gry lub wyczyszczenie jej danych może oznaczać utratę dostępu do profilu.</li>
+<li>Umowę możesz zakończyć w każdej chwili, <a href="/pl/delete-account">usuwając konto</a>. Usunięcia nie da się cofnąć.</li>
+</ul>
+
+<h2>5. Uczciwa gra</h2>
+<p>Zabronione jest:</p>
+<ul>
+<li>używanie autoklikerów, botów i zmodyfikowanych wersji gry oraz ingerowanie w komunikację z serwerem;</li>
+<li>ustawianie wyników meczów i używanie kilku kont do zdobywania punktów rankingu;</li>
+<li>wykorzystywanie błędów gry dla przewagi;</li>
+<li>używanie nicków i nazw grup, które są bezprawne, obraźliwe, nawołują do nienawiści, podszywają się pod innych albo zawierają dane osobowe;</li>
+<li>dostarczanie innych treści bezprawnych i zakłócanie gry innym.</li>
+</ul>
+<p>W zależności od wagi naruszenia możemy zmienić nick lub nazwę grupy, nie przyznać albo odebrać punkty rankingu, zawiesić lub usunąć konto. Jeśli się nie zgadzasz, napisz do nas, a sprawdzimy decyzję jeszcze raz.</p>
+
+<h2>6. Treści wirtualne</h2>
+<p>Punkty, energia, awatary i inne elementy gry nie mają wartości pieniężnej i nie można ich wymienić na pieniądze. Ranking zerujemy raz w roku.</p>
+
+<h2>7. Reklamy i zakupy</h2>
+<p>Gra może pokazywać reklamy poza meczem. Obecnie nie oferuje zakupów. Jeśli je wprowadzimy, cenę i warunki zobaczysz przed zakupem, a regulamin zaktualizujemy.</p>
+
+<h2>8. Dostępność i zmiany gry</h2>
+<p>Wciąż rozwijamy grę. Możemy zmieniać jej zasady, balans i zawartość oraz wyłączać serwery na czas prac. Jeśli zdecydujemy się zakończyć działanie funkcji online, zapowiemy to wcześniej na tej stronie albo w grze.</p>
+
+<h2>9. Prawa autorskie</h2>
+<p>Prawa do gry, jej nazwy i grafiki należą do usługodawcy lub jego licencjodawców. Możesz korzystać z gry na własny, niekomercyjny użytek. Możesz nagrywać swoją rozgrywkę i ją udostępniać.</p>
+
+<h2>10. Reklamacje</h2>
+<p>Reklamacje wysyłaj na ${email}. Opisz problem i podaj swój nick. Odpowiadamy w ciągu 14 dni. Konsument może też skorzystać z pozasądowego rozwiązywania sporów; informacje udostępnia UOKiK (<a href="https://uokik.gov.pl/">uokik.gov.pl</a>).</p>
+
+<h2>11. Postanowienia końcowe</h2>
+<p>Regulamin podlega prawu polskiemu. Nie ogranicza praw, które masz jako konsument na podstawie przepisów bezwzględnie obowiązujących, także w kraju, w którym mieszkasz. Zmiany regulaminu publikujemy na tej stronie z nową datą. Jeśli ich nie akceptujesz, możesz usunąć konto.</p>`,
+    },
+    'delete-account': {
+      title: 'Usuwanie konta i danych',
+      body: ({ email }) => `
+<p>Ta strona wyjaśnia, jak usunąć konto w grze Paper Square Fighters i powiązane z nim dane.</p>
+
+<h2>W grze</h2>
+<ol>
+<li>Otwórz Paper Square Fighters.</li>
+<li>Wejdź w <strong>Settings</strong> i wybierz <strong>Delete account</strong>.</li>
+<li>Potwierdź dwa razy.</li>
+</ol>
+<p>Konto znika od razu i nie da się go przywrócić.</p>
+
+<h2>Gdy gra jest już odinstalowana</h2>
+<p><strong>Profil był połączony z Google:</strong> zainstaluj grę ponownie, wybierz w profilu „Connect Google”, przejdź na zapisany profil i usuń konto jak wyżej.</p>
+<p><strong>Nie był połączony:</strong> napisz na ${email} z tematem „Usunięcie konta” i podaj nick dokładnie tak, jak wygląda w grze.</p>
+<p>Nie znamy adresów e-mail graczy, więc musimy się upewnić, że nikt nie usuwa cudzego konta. Czekamy 14 dni od zgłoszenia. Jeśli w tym czasie nikt nie zagra na tym koncie, usuwamy je, najpóźniej 30 dni po zgłoszeniu.</p>
+
+<h2>Co usuwamy</h2>
+<ul>
+<li>identyfikator konta, nick i awatar,</li>
+<li>powiązanie z kontem Google,</li>
+<li>punkty rankingu, wygrane i historię meczów używaną przez ranking,</li>
+<li>członkostwo w grupach razem z punktami i wynikami turniejów.</li>
+</ul>
+<p>Jeśli masz własną grupę, przejmuje ją inny członek. Grupa bez członków znika.</p>
+
+<h2>Co może zostać</h2>
+<p>Logi techniczne serwera, przechowywane tak długo, jak są potrzebne do jego działania i bezpieczeństwa, oraz korespondencja w sprawie zgłoszenia. Szczegóły są w <a href="/pl/privacy">Polityce prywatności</a>.</p>
+
+<h2>Usunięcie części danych</h2>
+<p>Jeśli chcesz usunąć tylko część danych, na przykład członkostwo w grupie, wyjdź z grupy w grze albo napisz na ${email}.</p>`,
+    },
+    contact: {
+      title: 'Kontakt',
+      body: ({ name, address, email }) => `
+<dl>
+<dt>Wydawca</dt><dd>${name}</dd>
+<dt>Adres</dt><dd>${address}</dd>
+<dt>E-mail</dt><dd>${email}</dd>
+</dl>
+<p>Gdy piszesz w sprawie konta, podaj swój nick. Odpowiadamy w ciągu 14 dni.</p>
+<p>Chcesz usunąć konto? Zrobisz to samodzielnie w grze: <a href="/pl/delete-account">zobacz jak</a>.</p>`,
+    },
+  },
+};
