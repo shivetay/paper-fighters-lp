@@ -6,6 +6,7 @@ import { home } from './src/home.mjs';
 import { legal } from './src/legal.mjs';
 
 const OUT = 'dist';
+const ORIGIN = 'https://paperfighters.com';
 const EFFECTIVE = '2026-12-22';
 const LEGAL_PAGES = ['privacy', 'terms', 'delete-account', 'contact'];
 
@@ -18,10 +19,9 @@ const escape = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', 
 
 function required(name) {
   const value = process.env[name]?.trim();
-  if (value) return escape(value);
-  // Na Vercelu brak danych wydawcy ma zatrzymać wdrożenie, a nie opublikować politykę z luką.
-  if (process.env.VERCEL) throw new Error(`Brak zmiennej ${name}`);
-  return `[${name}]`;
+  // Brak danych wydawcy ma zatrzymać wdrożenie, a nie opublikować politykę z luką.
+  if (!value) throw new Error(`Brak zmiennej ${name}`);
+  return escape(value);
 }
 
 const email = required('LEGAL_CONTACT_EMAIL');
@@ -31,7 +31,6 @@ const publisher = {
   email: `<a href="mailto:${email}">${email}</a>`,
   date: EFFECTIVE,
 };
-const origin = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL ?? 'localhost'}`;
 
 const href = (lang, page) => `${ui[lang].prefix}${page ? `/${page}` : ''}` || '/';
 
@@ -42,12 +41,12 @@ function layout(lang, page, { title, description, body, script = false, index = 
     return `<a href="${href(lang, p)}"${current}>${legal[lang][p].title}</a>`;
   }).join('\n');
   const meta = index
-    ? `<link rel="canonical" href="${origin}${href(lang, page)}">
-<link rel="alternate" hreflang="en" href="${origin}${href('en', page)}">
-<link rel="alternate" hreflang="pl" href="${origin}${href('pl', page)}">
+    ? `<link rel="canonical" href="${ORIGIN}${href(lang, page)}">
+<link rel="alternate" hreflang="en" href="${ORIGIN}${href('en', page)}">
+<link rel="alternate" hreflang="pl" href="${ORIGIN}${href('pl', page)}">
 <meta property="og:title" content="${title}">
 <meta property="og:type" content="website">
-<meta property="og:url" content="${origin}${href(lang, page)}">`
+<meta property="og:url" content="${ORIGIN}${href(lang, page)}">`
     : '<meta name="robots" content="noindex">';
   return `<!DOCTYPE html>
 <html lang="${lang}">

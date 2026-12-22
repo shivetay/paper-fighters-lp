@@ -46,12 +46,11 @@ export const legal = {
 
 <h2>5. Who receives the data</h2>
 <ul>
-<li><strong>Hostinger</strong>: hosting of the game server, located in the European Union (Lithuania).</li>
+<li><strong>Hostinger</strong>: hosting of the game server and this website, located in the European Union (Germany).</li>
 <li><strong>Google</strong>: app distribution through Google Play, optional Google sign-in and, once enabled, ads.</li>
-<li><strong>Vercel</strong>: hosting of this website.</li>
 <li>Public authorities, where the law requires it.</li>
 </ul>
-<p>We do not sell your data. Google and Vercel may process data outside the European Economic Area, including in the United States, on the basis of the safeguards provided for in the GDPR, such as the EU–US Data Privacy Framework or standard contractual clauses.</p>
+<p>We do not sell your data. Google may process data outside the European Economic Area, including in the United States, on the basis of the safeguards provided for in the GDPR, such as the EU–US Data Privacy Framework or standard contractual clauses.</p>
 
 <h2>6. How long we keep it</h2>
 <ul>
@@ -221,12 +220,11 @@ export const legal = {
 
 <h2>5. Kto otrzymuje dane</h2>
 <ul>
-<li><strong>Hostinger</strong>: hosting serwera gry, który znajduje się w Unii Europejskiej (Litwa).</li>
+<li><strong>Hostinger</strong>: hosting serwera gry i tej strony, który znajduje się w Unii Europejskiej (Niemcy).</li>
 <li><strong>Google</strong>: dystrybucja przez Google Play, opcjonalne logowanie Google, a po włączeniu także reklamy.</li>
-<li><strong>Vercel</strong>: hosting tej strony.</li>
 <li>Organy publiczne, gdy wymaga tego prawo.</li>
 </ul>
-<p>Nie sprzedajemy danych. Google i Vercel mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym, w tym w USA, z zabezpieczeniami przewidzianymi w RODO, takimi jak Ramy ochrony danych UE–USA albo standardowe klauzule umowne.</p>
+<p>Nie sprzedajemy danych. Google może przetwarzać dane poza Europejskim Obszarem Gospodarczym, w tym w USA, z zabezpieczeniami przewidzianymi w RODO, takimi jak Ramy ochrony danych UE–USA albo standardowe klauzule umowne.</p>
 
 <h2>6. Jak długo przechowujemy dane</h2>
 <ul>
