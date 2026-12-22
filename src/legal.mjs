@@ -35,19 +35,19 @@ export const legal = {
 <p>Other players see your nickname, avatar, points, wins and match results. Members of your groups also see that you belong to the group. Do not put personal data in your nickname or group names. Other players never see your Google identifier.</p>
 
 <h2>4. Advertising</h2>
-<p>The version distributed in the store does not show ads at the moment. Test builds show Google test ads. We plan to use Google AdMob, and this section describes how it will work once ads are on.</p>
+<p>The Android game shows ads from Google AdMob in the menu, in the profile, while searching for an opponent and after a match. Test builds show Google test ads.</p>
 <ul>
-<li>We will request <strong>non-personalised ads</strong> only, which are not based on your past behaviour.</li>
+<li>We request only <strong>non-personalised ads</strong>, which are not based on your past behaviour.</li>
 <li>Google may still process your IP address, device identifiers, approximate location derived from the IP address, ad interactions and diagnostic data, to deliver and measure ads and prevent fraud.</li>
-<li>Where the law requires it, including in the European Economic Area, the United Kingdom and Switzerland, the game will ask for your consent before loading ads. The basis is your consent, Art. 6(1)(a). You will be able to change your choice in the game settings.</li>
-<li>Ads will not appear during a match.</li>
+<li>Where the law requires it, including in the European Economic Area, the United Kingdom and Switzerland, the game asks for your choice before loading ads. The basis is your consent, Art. 6(1)(a). If you refuse, Google may show limited ads, which do not use advertising identifiers, or no ads. You can change your choice in the game settings under “Ad privacy”.</li>
+<li>Ads do not appear during a match.</li>
 </ul>
 <p>More: <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>5. Who receives the data</h2>
 <ul>
 <li><strong>Hostinger</strong>: hosting of the game server and this website, located in the European Union (Germany).</li>
-<li><strong>Google</strong>: app distribution through Google Play, optional Google sign-in and, once enabled, ads.</li>
+<li><strong>Google</strong>: app distribution through Google Play, optional Google sign-in and ads.</li>
 <li>Public authorities, where the law requires it.</li>
 </ul>
 <p>We do not sell your data. Google may process data outside the European Economic Area, including in the United States, on the basis of the safeguards provided for in the GDPR, such as the EU–US Data Privacy Framework or standard contractual clauses.</p>
@@ -209,19 +209,19 @@ export const legal = {
 <p>Inni gracze widzą Twój nick, awatar, punkty, wygrane i wyniki meczów. Członkowie Twoich grup widzą też, że do nich należysz. Nie wpisuj danych osobowych w nicku ani w nazwach grup. Identyfikatora Google inni gracze nie widzą nigdy.</p>
 
 <h2>4. Reklamy</h2>
-<p>Wersja ze sklepu nie pokazuje obecnie reklam. Wersje testowe pokazują reklamy testowe Google. Planujemy korzystać z Google AdMob, a ta sekcja opisuje, jak to będzie działać po włączeniu reklam.</p>
+<p>Gra na Androida pokazuje reklamy Google AdMob w menu, w profilu, przy szukaniu rywala i po meczu. Wersje testowe pokazują reklamy testowe Google.</p>
 <ul>
-<li>Będziemy prosić tylko o <strong>reklamy niespersonalizowane</strong>, czyli takie, których nie dobiera się na podstawie Twoich wcześniejszych zachowań.</li>
+<li>Prosimy tylko o <strong>reklamy niespersonalizowane</strong>, czyli takie, których nie dobiera się na podstawie Twoich wcześniejszych zachowań.</li>
 <li>Google może mimo to przetwarzać adres IP, identyfikatory urządzenia, przybliżoną lokalizację ustaloną z adresu IP, interakcje z reklamami i dane diagnostyczne, żeby wyświetlać i mierzyć reklamy oraz zapobiegać nadużyciom.</li>
-<li>Tam, gdzie wymaga tego prawo, w tym w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii, gra zapyta o zgodę przed wczytaniem reklam. Podstawą jest Twoja zgoda, art. 6 ust. 1 lit. a. Wybór zmienisz w ustawieniach gry.</li>
-<li>Reklam nie będzie w trakcie meczu.</li>
+<li>Tam, gdzie wymaga tego prawo, w tym w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii, gra pyta o Twój wybór przed wczytaniem reklam. Podstawą jest Twoja zgoda, art. 6 ust. 1 lit. a. Jeśli odmówisz, Google może pokazać reklamy ograniczone, które nie używają identyfikatorów reklamowych, albo żadnych. Wybór zmienisz w ustawieniach gry, w „Ad privacy”.</li>
+<li>W trakcie meczu reklam nie ma.</li>
 </ul>
 <p>Więcej: <a href="https://policies.google.com/technologies/partner-sites?hl=pl">jak Google używa informacji z aplikacji korzystających z jego usług</a> i <a href="https://policies.google.com/privacy?hl=pl">Polityka prywatności Google</a>.</p>
 
 <h2>5. Kto otrzymuje dane</h2>
 <ul>
 <li><strong>Hostinger</strong>: hosting serwera gry i tej strony, który znajduje się w Unii Europejskiej (Niemcy).</li>
-<li><strong>Google</strong>: dystrybucja przez Google Play, opcjonalne logowanie Google, a po włączeniu także reklamy.</li>
+<li><strong>Google</strong>: dystrybucja przez Google Play, opcjonalne logowanie Google i reklamy.</li>
 <li>Organy publiczne, gdy wymaga tego prawo.</li>
 </ul>
 <p>Nie sprzedajemy danych. Google może przetwarzać dane poza Europejskim Obszarem Gospodarczym, w tym w USA, z zabezpieczeniami przewidzianymi w RODO, takimi jak Ramy ochrony danych UE–USA albo standardowe klauzule umowne.</p>
