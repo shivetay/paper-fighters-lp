@@ -23,16 +23,18 @@ export const legal = {
 <tr><td>Nickname, avatar number, date of your last nickname change</td><td>Showing you to opponents and in rankings</td><td>Contract, Art. 6(1)(b)</td></tr>
 <tr><td>Ranking points, wins, times of recent ranked matches against the same opponent, in-game limits</td><td>Rankings, matches and preventing point farming</td><td>Contract, Art. 6(1)(b); legitimate interest in fair play, Art. 6(1)(f)</td></tr>
 <tr><td>Groups you create or join, their names, group results and tournaments</td><td>Playing with friends</td><td>Contract, Art. 6(1)(b)</td></tr>
+<tr><td>Your friends list, invites you send and receive, and players you block</td><td>Inviting friends, adding them to groups and stopping unwanted invites</td><td>Contract, Art. 6(1)(b); for blocks, legitimate interest in protecting players, Art. 6(1)(f)</td></tr>
 <tr><td>Times and number of your taps during a match</td><td>Deciding the result and detecting cheating</td><td>Contract, Art. 6(1)(b); legitimate interest in fair play, Art. 6(1)(f)</td></tr>
 <tr><td>Google account identifier, only if you choose “Connect Google”</td><td>Recovering your profile on another phone</td><td>Contract, Art. 6(1)(b)</td></tr>
 <tr><td>IP address and technical connection data</td><td>Running and securing the server and this website</td><td>Legitimate interest in security, Art. 6(1)(f)</td></tr>
+<tr><td>Crash reports, only if you agree: error type and place in the code, game version, phone model, system version and technical state, game mode and screen, time, random identifiers of the installation, session and report</td><td>Finding and fixing errors in the game</td><td>Consent, Art. 6(1)(a)</td></tr>
 <tr><td>What you write to us by email</td><td>Answering you</td><td>Legitimate interest in handling requests, Art. 6(1)(f)</td></tr>
 </tbody></table></div>
 <p>When you connect Google, the game sends our server a sign-in token from Google. The token may contain your email address, name and photo. We use it only to verify the account and store only the Google account identifier.</p>
 <p>Providing this data is voluntary, but online play does not work without an account identifier. Offline training needs no account.</p>
 
 <h2>3. What other players see</h2>
-<p>Other players see your nickname, avatar, points, wins and match results. Members of your groups also see that you belong to the group. Do not put personal data in your nickname or group names. Other players never see your Google identifier.</p>
+<p>Other players see your nickname, avatar, points, wins and match results. Members of your groups also see that you belong to the group. Your friends list and invites are visible only to you; each friend or invited player sees only their own connection with you. Anyone who knows your nickname can send you an invite, which you can decline or block. We do not tell a player that you have blocked them. A friend can add you to a group they belong to without asking again, and you can leave it at any time. Do not put personal data in your nickname or group names. Other players never see your Google identifier.</p>
 
 <h2>4. Advertising</h2>
 <p>The Android game shows ads from Google AdMob in the menu, in the profile, while searching for an opponent and after a match. Test builds show Google test ads.</p>
@@ -44,39 +46,51 @@ export const legal = {
 </ul>
 <p>More: <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2>5. Who receives the data</h2>
+<h2>5. Crash reports</h2>
+<p>The Android game can send crash and error reports through Firebase Crashlytics, a Google service. It asks you once, after your first match, and sends nothing unless you agree.</p>
+<ul>
+<li>A report contains the type of error (for system-level crashes also its technical message) and the place in the code where it happened, the time, game version, phone model, system version, technical state of the phone such as free memory, storage and screen orientation, and the game mode and screen.</li>
+<li>Google adds random identifiers of the game installation, session and report, which show how many installations an error affects. We have turned off separate session statistics, so Google gets this data only with a report. As with any connection, Google also receives your IP address.</li>
+<li>We do not add your nickname, account identifier or Google identifier to reports.</li>
+<li>You can change your mind at any time in the game settings under “Crash reports”. After you switch it off, the game stops sending reports and deletes those not yet sent, at the latest the next time it starts. Refusing does not affect the game.</li>
+</ul>
+<p>More: <a href="https://firebase.google.com/support/privacy">privacy and security in Firebase</a>.</p>
+
+<h2>6. Who receives the data</h2>
 <ul>
 <li><strong>Hostinger</strong>: hosting of the game server and this website, located in the European Union (Germany).</li>
-<li><strong>Google</strong>: app distribution through Google Play, optional Google sign-in and ads.</li>
+<li><strong>Google</strong>: app distribution through Google Play, optional Google sign-in, ads and, with your consent, crash reports. Google processes crash reports on our behalf.</li>
 <li>Public authorities, where the law requires it.</li>
 </ul>
 <p>We do not sell your data. Google may process data outside the European Economic Area, including in the United States, on the basis of the safeguards provided for in the GDPR, such as the EU–US Data Privacy Framework or standard contractual clauses.</p>
 
-<h2>6. How long we keep it</h2>
+<h2>7. How long we keep it</h2>
 <ul>
 <li>Account data and results: until you delete the account. The game ranking is reset once a year.</li>
+<li>Friends and invites: until you or the other player remove them. Blocks: until you lift them by inviting that player. All of them also disappear when either of you deletes their account.</li>
 <li>Technical logs: for as long as needed to run and secure the server.</li>
+<li>Crash reports: Google keeps them with their identifiers for 90 days and then starts deleting them.</li>
 <li>Emails: for as long as needed to handle your request and to show that we did.</li>
 </ul>
 <p>Uninstalling the game does not delete your account on the server. See <a href="/delete-account">how to delete your account</a>.</p>
 
-<h2>7. Data on your phone</h2>
-<p>The game keeps your account identifier in the secure storage of your phone and your sound, vibration and avatar settings in the app’s memory. You remove them by uninstalling the game or clearing its data.</p>
+<h2>8. Data on your phone</h2>
+<p>The game keeps your account identifier in the secure storage of your phone and your sound, vibration, avatar and crash report settings in the app’s memory. You remove them by uninstalling the game or clearing its data.</p>
 
-<h2>8. Your rights</h2>
+<h2>9. Your rights</h2>
 <p>You can ask for access to your data, a copy, correction, deletion, restriction of processing or transfer, and you can object to processing based on legitimate interest. You can withdraw consent at any time, which does not affect earlier processing. Write to ${email} and include your nickname. We reply within one month.</p>
 <p>You can also complain to your data protection authority. In Poland this is the President of the Personal Data Protection Office (<a href="https://uodo.gov.pl/en">uodo.gov.pl</a>).</p>
 
-<h2>9. Children</h2>
+<h2>10. Children</h2>
 <p>The game is intended for people aged 13 or older and is not directed at children. If you believe a younger child has given us data, write to us and we will delete it. Where local law requires a parent’s consent for a teenager’s data, a parent or guardian should give it.</p>
 
-<h2>10. Automated decisions</h2>
+<h2>11. Automated decisions</h2>
 <p>The server automatically decides match results and may withhold points from a match with tapping that looks automated. These decisions only affect the game and have no legal or similarly significant effect on you. If you think it was a mistake, write to us.</p>
 
-<h2>11. This website</h2>
+<h2>12. This website</h2>
 <p>The website uses no cookies, analytics or advertising. The hosting provider processes IP addresses in order to deliver the pages.</p>
 
-<h2>12. Changes</h2>
+<h2>13. Changes</h2>
 <p>We publish changes on this page with a new effective date. If a change is significant, we will also announce it in the game or in the store.</p>`,
     },
     terms: {
@@ -153,12 +167,13 @@ export const legal = {
 <li>your account identifier, nickname and avatar,</li>
 <li>the link to your Google account,</li>
 <li>ranking points, wins and match history used by the ranking,</li>
-<li>your membership of groups, with your group points and tournament results.</li>
+<li>your membership of groups, with your group points and tournament results,</li>
+<li>your friends, invites and blocks; you also disappear from other players’ lists.</li>
 </ul>
 <p>If you own a group, another member becomes its owner. A group with no members left is deleted.</p>
 
 <h2>What may remain</h2>
-<p>Technical server logs, kept for as long as needed to run and secure the server, and our email exchange about your request. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
+<p>Technical server logs, kept for as long as needed to run and secure the server, and our email exchange about your request. Crash reports, if you agreed to them, are not linked to your account, so we cannot find yours; Google keeps them for 90 days and then starts deleting them. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
 
 <h2>Deleting only some of your data</h2>
 <p>To have only part of your data deleted, for example your group membership, leave the group in the game or write to ${email}.</p>`,
@@ -197,16 +212,18 @@ export const legal = {
 <tr><td>Nick, numer awatara, data ostatniej zmiany nicku</td><td>Pokazanie Cię rywalom i w rankingach</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
 <tr><td>Punkty rankingu, wygrane, czas ostatnich meczów rankingowych z tym samym rywalem, limity w grze</td><td>Rankingi, mecze i ochrona przed nabijaniem punktów</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: uczciwa gra, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Grupy, które zakładasz lub do których dołączasz, ich nazwy, wyniki i turnieje</td><td>Gra ze znajomymi</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
+<tr><td>Lista znajomych, wysłane i otrzymane zaproszenia oraz zablokowani przez Ciebie gracze</td><td>Zapraszanie znajomych, dodawanie ich do grup i ochrona przed niechcianymi zaproszeniami</td><td>Umowa, art. 6 ust. 1 lit. b; przy blokadach uzasadniony interes: ochrona graczy, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Czas i liczba tapnięć w trakcie meczu</td><td>Ustalenie wyniku i wykrywanie oszustw</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: uczciwa gra, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Identyfikator konta Google, tylko gdy wybierzesz „Connect Google”</td><td>Odzyskanie profilu na innym telefonie</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
 <tr><td>Adres IP i techniczne dane połączenia</td><td>Działanie i bezpieczeństwo serwera oraz tej strony</td><td>Uzasadniony interes: bezpieczeństwo, art. 6 ust. 1 lit. f</td></tr>
+<tr><td>Raporty awarii, tylko za Twoją zgodą: rodzaj błędu i miejsce w kodzie, wersja gry, model telefonu, wersja i stan techniczny systemu, tryb i ekran gry, czas, losowe identyfikatory instalacji, sesji i raportu</td><td>Znajdowanie i naprawianie błędów gry</td><td>Zgoda, art. 6 ust. 1 lit. a</td></tr>
 <tr><td>Treść e-maili, które do nas wysyłasz</td><td>Odpowiedź na wiadomość</td><td>Uzasadniony interes: obsługa zgłoszeń, art. 6 ust. 1 lit. f</td></tr>
 </tbody></table></div>
 <p>Gdy łączysz konto Google, gra wysyła na nasz serwer token logowania od Google. Token może zawierać Twój e-mail, imię i nazwisko oraz zdjęcie. Używamy go tylko do sprawdzenia konta, a zapisujemy wyłącznie identyfikator konta Google.</p>
 <p>Podanie danych jest dobrowolne, ale gra online nie działa bez identyfikatora konta. Trening offline nie wymaga konta.</p>
 
 <h2>3. Co widzą inni gracze</h2>
-<p>Inni gracze widzą Twój nick, awatar, punkty, wygrane i wyniki meczów. Członkowie Twoich grup widzą też, że do nich należysz. Nie wpisuj danych osobowych w nicku ani w nazwach grup. Identyfikatora Google inni gracze nie widzą nigdy.</p>
+<p>Inni gracze widzą Twój nick, awatar, punkty, wygrane i wyniki meczów. Członkowie Twoich grup widzą też, że do nich należysz. Listę znajomych i zaproszenia widzisz tylko Ty, a znajomy lub zaproszony gracz widzi tylko swoje powiązanie z Tobą. Zaproszenie może Ci wysłać każdy, kto zna Twój nick, a Ty możesz je odrzucić albo zablokować gracza. Nie informujemy go o blokadzie. Znajomy może dodać Cię do grupy, do której należy, bez ponownego pytania, a Ty możesz z niej wyjść w każdej chwili. Nie wpisuj danych osobowych w nicku ani w nazwach grup. Identyfikatora Google inni gracze nie widzą nigdy.</p>
 
 <h2>4. Reklamy</h2>
 <p>Gra na Androida pokazuje reklamy Google AdMob w menu, w profilu, przy szukaniu rywala i po meczu. Wersje testowe pokazują reklamy testowe Google.</p>
@@ -218,39 +235,51 @@ export const legal = {
 </ul>
 <p>Więcej: <a href="https://policies.google.com/technologies/partner-sites?hl=pl">jak Google używa informacji z aplikacji korzystających z jego usług</a> i <a href="https://policies.google.com/privacy?hl=pl">Polityka prywatności Google</a>.</p>
 
-<h2>5. Kto otrzymuje dane</h2>
+<h2>5. Raporty awarii</h2>
+<p>Gra na Androida może wysyłać raporty o awariach i błędach przez Firebase Crashlytics, usługę Google. Pyta o to raz, po pierwszym meczu, i bez Twojej zgody nic nie wysyła.</p>
+<ul>
+<li>Raport zawiera rodzaj błędu (przy awarii na poziomie systemu także jego techniczny opis) i miejsce w kodzie, w którym wystąpił, czas, wersję gry, model telefonu, wersję systemu, stan techniczny telefonu, na przykład wolną pamięć, miejsce na dane i ułożenie ekranu, oraz tryb i ekran gry.</li>
+<li>Google dodaje losowe identyfikatory instalacji gry, sesji i raportu, które pokazują, ilu instalacji dotyczy błąd. Osobne statystyki sesji wyłączyliśmy, więc Google dostaje te dane tylko razem z raportem. Jak przy każdym połączeniu, Google otrzymuje też Twój adres IP.</li>
+<li>Nie dodajemy do raportów Twojego nicku, identyfikatora konta ani identyfikatora Google.</li>
+<li>Zdanie zmienisz w każdej chwili w ustawieniach gry, w „Crash reports”. Po wyłączeniu gra przestaje wysyłać raporty i usuwa te jeszcze niewysłane, najpóźniej przy następnym uruchomieniu. Odmowa nie wpływa na grę.</li>
+</ul>
+<p>Więcej: <a href="https://firebase.google.com/support/privacy?hl=pl">prywatność i bezpieczeństwo w Firebase</a>.</p>
+
+<h2>6. Kto otrzymuje dane</h2>
 <ul>
 <li><strong>Hostinger</strong>: hosting serwera gry i tej strony, który znajduje się w Unii Europejskiej (Niemcy).</li>
-<li><strong>Google</strong>: dystrybucja przez Google Play, opcjonalne logowanie Google i reklamy.</li>
+<li><strong>Google</strong>: dystrybucja przez Google Play, opcjonalne logowanie Google, reklamy i, za Twoją zgodą, raporty awarii. Raporty awarii Google przetwarza w naszym imieniu.</li>
 <li>Organy publiczne, gdy wymaga tego prawo.</li>
 </ul>
 <p>Nie sprzedajemy danych. Google może przetwarzać dane poza Europejskim Obszarem Gospodarczym, w tym w USA, z zabezpieczeniami przewidzianymi w RODO, takimi jak Ramy ochrony danych UE–USA albo standardowe klauzule umowne.</p>
 
-<h2>6. Jak długo przechowujemy dane</h2>
+<h2>7. Jak długo przechowujemy dane</h2>
 <ul>
 <li>Dane konta i wyniki: do usunięcia konta. Ranking gry zerujemy raz w roku.</li>
+<li>Znajomi i zaproszenia: do usunięcia przez Ciebie lub drugiego gracza. Blokady: do chwili, gdy je zdejmiesz, zapraszając tego gracza. Wszystkie znikają też, gdy jedno z Was usunie konto.</li>
 <li>Logi techniczne: tak długo, jak są potrzebne do działania i bezpieczeństwa serwera.</li>
+<li>Raporty awarii: Google przechowuje je razem z identyfikatorami przez 90 dni, a potem zaczyna je usuwać.</li>
 <li>E-maile: tak długo, jak wymaga tego obsługa zgłoszenia i wykazanie, że je załatwiliśmy.</li>
 </ul>
 <p>Odinstalowanie gry nie usuwa konta z serwera. Zobacz, <a href="/pl/delete-account">jak usunąć konto</a>.</p>
 
-<h2>7. Dane w telefonie</h2>
-<p>Gra trzyma identyfikator konta w bezpiecznym magazynie telefonu, a ustawienia dźwięku, wibracji i awatara w pamięci aplikacji. Usuniesz je, odinstalowując grę albo czyszcząc jej dane.</p>
+<h2>8. Dane w telefonie</h2>
+<p>Gra trzyma identyfikator konta w bezpiecznym magazynie telefonu, a ustawienia dźwięku, wibracji, awatara i raportów awarii w pamięci aplikacji. Usuniesz je, odinstalowując grę albo czyszcząc jej dane.</p>
 
-<h2>8. Twoje prawa</h2>
+<h2>9. Twoje prawa</h2>
 <p>Możesz żądać dostępu do danych, ich kopii, sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia, a także sprzeciwić się przetwarzaniu opartemu na uzasadnionym interesie. Zgodę możesz wycofać w każdej chwili, co nie wpływa na wcześniejsze przetwarzanie. Napisz na ${email} i podaj swój nick. Odpowiadamy w ciągu miesiąca.</p>
 <p>Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl/">uodo.gov.pl</a>).</p>
 
-<h2>9. Dzieci</h2>
+<h2>10. Dzieci</h2>
 <p>Gra jest przeznaczona dla osób od 13 lat i nie jest skierowana do dzieci. Jeśli uważasz, że dane przekazało nam młodsze dziecko, napisz, a je usuniemy. Tam, gdzie prawo wymaga zgody rodzica na przetwarzanie danych nastolatka, powinien ją wyrazić rodzic lub opiekun.</p>
 
-<h2>10. Decyzje automatyczne</h2>
+<h2>11. Decyzje automatyczne</h2>
 <p>Serwer automatycznie rozstrzyga mecze i może nie przyznać punktów za mecz, w którym tapnięcia wyglądają na automatyczne. Te decyzje dotyczą tylko gry i nie mają dla Ciebie skutków prawnych ani podobnie istotnych. Jeśli uważasz, że to pomyłka, napisz do nas.</p>
 
-<h2>11. Ta strona</h2>
+<h2>12. Ta strona</h2>
 <p>Strona nie używa plików cookie, analityki ani reklam. Dostawca hostingu przetwarza adresy IP, żeby ją wyświetlić.</p>
 
-<h2>12. Zmiany</h2>
+<h2>13. Zmiany</h2>
 <p>Zmiany publikujemy na tej stronie z nową datą. O istotnych zmianach poinformujemy też w grze albo w sklepie.</p>`,
     },
     terms: {
@@ -327,12 +356,13 @@ export const legal = {
 <li>identyfikator konta, nick i awatar,</li>
 <li>powiązanie z kontem Google,</li>
 <li>punkty rankingu, wygrane i historię meczów używaną przez ranking,</li>
-<li>członkostwo w grupach razem z punktami i wynikami turniejów.</li>
+<li>członkostwo w grupach razem z punktami i wynikami turniejów,</li>
+<li>znajomych, zaproszenia i blokady; znikasz też z list innych graczy.</li>
 </ul>
 <p>Jeśli masz własną grupę, przejmuje ją inny członek. Grupa bez członków znika.</p>
 
 <h2>Co może zostać</h2>
-<p>Logi techniczne serwera, przechowywane tak długo, jak są potrzebne do jego działania i bezpieczeństwa, oraz korespondencja w sprawie zgłoszenia. Szczegóły są w <a href="/pl/privacy">Polityce prywatności</a>.</p>
+<p>Logi techniczne serwera, przechowywane tak długo, jak są potrzebne do jego działania i bezpieczeństwa, oraz korespondencja w sprawie zgłoszenia. Raporty awarii, jeśli była na nie zgoda, nie są powiązane z kontem, więc nie umiemy wskazać Twoich; Google przechowuje je przez 90 dni, a potem zaczyna usuwać. Szczegóły są w <a href="/pl/privacy">Polityce prywatności</a>.</p>
 
 <h2>Usunięcie części danych</h2>
 <p>Jeśli chcesz usunąć tylko część danych, na przykład członkostwo w grupie, wyjdź z grupy w grze albo napisz na ${email}.</p>`,
