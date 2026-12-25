@@ -27,7 +27,7 @@ export const legal = {
 <tr><td>Times and number of your taps during a match</td><td>Deciding the result and detecting cheating</td><td>Contract, Art. 6(1)(b); legitimate interest in fair play, Art. 6(1)(f)</td></tr>
 <tr><td>Google account identifier, only if you choose “Connect Google”</td><td>Recovering your profile on another phone</td><td>Contract, Art. 6(1)(b)</td></tr>
 <tr><td>IP address and technical connection data</td><td>Running and securing the server and this website</td><td>Legitimate interest in security, Art. 6(1)(f)</td></tr>
-<tr><td>Crash reports, only if you agree: error type and place in the code, game version, phone model, system version and technical state, game mode and screen, time, random identifiers of the installation and the report</td><td>Finding and fixing errors in the game</td><td>Consent, Art. 6(1)(a)</td></tr>
+<tr><td>Crash reports, only if you agree: error type and place in the code, game version, phone model, system version and technical state, game mode and screen, time, random identifiers of the installation, session and report</td><td>Finding and fixing errors in the game</td><td>Consent, Art. 6(1)(a)</td></tr>
 <tr><td>What you write to us by email</td><td>Answering you</td><td>Legitimate interest in handling requests, Art. 6(1)(f)</td></tr>
 </tbody></table></div>
 <p>When you connect Google, the game sends our server a sign-in token from Google. The token may contain your email address, name and photo. We use it only to verify the account and store only the Google account identifier.</p>
@@ -50,7 +50,7 @@ export const legal = {
 <p>The Android game can send crash and error reports through Firebase Crashlytics, a Google service. It asks you once, after your first match, and sends nothing unless you agree.</p>
 <ul>
 <li>A report contains the type of error (for system-level crashes also its technical message) and the place in the code where it happened, the time, game version, phone model, system version, technical state of the phone such as free memory, storage and screen orientation, and the game mode and screen.</li>
-<li>Google adds random identifiers of the game installation and the report, which show how many installations an error affects. We have turned off the collection of data about when you play. As with any connection, Google also receives your IP address.</li>
+<li>Google adds random identifiers of the game installation, session and report, which show how many installations an error affects. We have turned off separate session statistics, so Google gets this data only with a report. As with any connection, Google also receives your IP address.</li>
 <li>We do not add your nickname, account identifier or Google identifier to reports.</li>
 <li>You can change your mind at any time in the game settings under “Crash reports”. After you switch it off, the game stops sending reports and deletes those not yet sent, at the latest the next time it starts. Refusing does not affect the game.</li>
 </ul>
@@ -216,7 +216,7 @@ export const legal = {
 <tr><td>Czas i liczba tapnięć w trakcie meczu</td><td>Ustalenie wyniku i wykrywanie oszustw</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: uczciwa gra, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Identyfikator konta Google, tylko gdy wybierzesz „Connect Google”</td><td>Odzyskanie profilu na innym telefonie</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
 <tr><td>Adres IP i techniczne dane połączenia</td><td>Działanie i bezpieczeństwo serwera oraz tej strony</td><td>Uzasadniony interes: bezpieczeństwo, art. 6 ust. 1 lit. f</td></tr>
-<tr><td>Raporty awarii, tylko za Twoją zgodą: rodzaj błędu i miejsce w kodzie, wersja gry, model telefonu, wersja i stan techniczny systemu, tryb i ekran gry, czas, losowe identyfikatory instalacji i raportu</td><td>Znajdowanie i naprawianie błędów gry</td><td>Zgoda, art. 6 ust. 1 lit. a</td></tr>
+<tr><td>Raporty awarii, tylko za Twoją zgodą: rodzaj błędu i miejsce w kodzie, wersja gry, model telefonu, wersja i stan techniczny systemu, tryb i ekran gry, czas, losowe identyfikatory instalacji, sesji i raportu</td><td>Znajdowanie i naprawianie błędów gry</td><td>Zgoda, art. 6 ust. 1 lit. a</td></tr>
 <tr><td>Treść e-maili, które do nas wysyłasz</td><td>Odpowiedź na wiadomość</td><td>Uzasadniony interes: obsługa zgłoszeń, art. 6 ust. 1 lit. f</td></tr>
 </tbody></table></div>
 <p>Gdy łączysz konto Google, gra wysyła na nasz serwer token logowania od Google. Token może zawierać Twój e-mail, imię i nazwisko oraz zdjęcie. Używamy go tylko do sprawdzenia konta, a zapisujemy wyłącznie identyfikator konta Google.</p>
@@ -239,7 +239,7 @@ export const legal = {
 <p>Gra na Androida może wysyłać raporty o awariach i błędach przez Firebase Crashlytics, usługę Google. Pyta o to raz, po pierwszym meczu, i bez Twojej zgody nic nie wysyła.</p>
 <ul>
 <li>Raport zawiera rodzaj błędu (przy awarii na poziomie systemu także jego techniczny opis) i miejsce w kodzie, w którym wystąpił, czas, wersję gry, model telefonu, wersję systemu, stan techniczny telefonu, na przykład wolną pamięć, miejsce na dane i ułożenie ekranu, oraz tryb i ekran gry.</li>
-<li>Google dodaje losowe identyfikatory instalacji gry i raportu, które pokazują, ilu instalacji dotyczy błąd. Zbieranie danych o tym, kiedy grasz, wyłączyliśmy. Jak przy każdym połączeniu, Google otrzymuje też Twój adres IP.</li>
+<li>Google dodaje losowe identyfikatory instalacji gry, sesji i raportu, które pokazują, ilu instalacji dotyczy błąd. Osobne statystyki sesji wyłączyliśmy, więc Google dostaje te dane tylko razem z raportem. Jak przy każdym połączeniu, Google otrzymuje też Twój adres IP.</li>
 <li>Nie dodajemy do raportów Twojego nicku, identyfikatora konta ani identyfikatora Google.</li>
 <li>Zdanie zmienisz w każdej chwili w ustawieniach gry, w „Crash reports”. Po wyłączeniu gra przestaje wysyłać raporty i usuwa te jeszcze niewysłane, najpóźniej przy następnym uruchomieniu. Odmowa nie wpływa na grę.</li>
 </ul>
