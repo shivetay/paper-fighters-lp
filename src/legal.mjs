@@ -59,6 +59,7 @@ export const legal = {
 <h2>6. Who receives the data</h2>
 <ul>
 <li><strong>Hostinger</strong>: hosting of the game server and this website, located in the European Union (Germany).</li>
+<li><strong>Cloudflare</strong>: storage of encrypted server backups, located in the European Union. Cloudflare does not have the key needed to read them.</li>
 <li><strong>Google</strong>: app distribution through Google Play, optional Google sign-in, ads and, with your consent, crash reports. Google processes crash reports on our behalf.</li>
 <li>Public authorities, where the law requires it.</li>
 </ul>
@@ -68,6 +69,7 @@ export const legal = {
 <ul>
 <li>Account data and results: until you delete the account. The game ranking is reset once a year.</li>
 <li>Friends and invites: until you or the other player remove them. Blocks: until you lift them by inviting that player. All of them also disappear when either of you deletes their account.</li>
+<li>Server backups: we make an encrypted copy of the game data every night and delete it automatically after 30 days. Data you delete disappears from the backups within that time.</li>
 <li>Technical logs: for as long as needed to run and secure the server.</li>
 <li>Crash reports: Google keeps them with their identifiers for 90 days and then starts deleting them.</li>
 <li>Emails: for as long as needed to handle your request and to show that we did.</li>
@@ -173,6 +175,7 @@ export const legal = {
 <p>If you own a group, another member becomes its owner. A group with no members left is deleted.</p>
 
 <h2>What may remain</h2>
+<p>Encrypted server backups, which we delete automatically after 30 days. We use them only to restore the game after a failure.</p>
 <p>Technical server logs, kept for as long as needed to run and secure the server, and our email exchange about your request. Crash reports, if you agreed to them, are not linked to your account, so we cannot find yours; Google keeps them for 90 days and then starts deleting them. Details are in the <a href="/privacy">Privacy Policy</a>.</p>
 
 <h2>Deleting only some of your data</h2>
@@ -248,6 +251,7 @@ export const legal = {
 <h2>6. Kto otrzymuje dane</h2>
 <ul>
 <li><strong>Hostinger</strong>: hosting serwera gry i tej strony, który znajduje się w Unii Europejskiej (Niemcy).</li>
+<li><strong>Cloudflare</strong>: przechowywanie zaszyfrowanych kopii zapasowych serwera w Unii Europejskiej. Cloudflare nie ma klucza, który pozwala je odczytać.</li>
 <li><strong>Google</strong>: dystrybucja przez Google Play, opcjonalne logowanie Google, reklamy i, za Twoją zgodą, raporty awarii. Raporty awarii Google przetwarza w naszym imieniu.</li>
 <li>Organy publiczne, gdy wymaga tego prawo.</li>
 </ul>
@@ -257,6 +261,7 @@ export const legal = {
 <ul>
 <li>Dane konta i wyniki: do usunięcia konta. Ranking gry zerujemy raz w roku.</li>
 <li>Znajomi i zaproszenia: do usunięcia przez Ciebie lub drugiego gracza. Blokady: do chwili, gdy je zdejmiesz, zapraszając tego gracza. Wszystkie znikają też, gdy jedno z Was usunie konto.</li>
+<li>Kopie zapasowe serwera: co noc robimy zaszyfrowaną kopię danych gry i automatycznie kasujemy ją po 30 dniach. W tym czasie usunięte dane znikają także z kopii.</li>
 <li>Logi techniczne: tak długo, jak są potrzebne do działania i bezpieczeństwa serwera.</li>
 <li>Raporty awarii: Google przechowuje je razem z identyfikatorami przez 90 dni, a potem zaczyna je usuwać.</li>
 <li>E-maile: tak długo, jak wymaga tego obsługa zgłoszenia i wykazanie, że je załatwiliśmy.</li>
@@ -362,6 +367,7 @@ export const legal = {
 <p>Jeśli masz własną grupę, przejmuje ją inny członek. Grupa bez członków znika.</p>
 
 <h2>Co może zostać</h2>
+<p>Zaszyfrowane kopie zapasowe serwera, które automatycznie kasujemy po 30 dniach. Używamy ich tylko do przywrócenia gry po awarii.</p>
 <p>Logi techniczne serwera, przechowywane tak długo, jak są potrzebne do jego działania i bezpieczeństwa, oraz korespondencja w sprawie zgłoszenia. Raporty awarii, jeśli była na nie zgoda, nie są powiązane z kontem, więc nie umiemy wskazać Twoich; Google przechowuje je przez 90 dni, a potem zaczyna usuwać. Szczegóły są w <a href="/pl/privacy">Polityce prywatności</a>.</p>
 
 <h2>Usunięcie części danych</h2>
