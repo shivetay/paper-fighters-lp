@@ -21,6 +21,7 @@ export const legal = {
 <tbody>
 <tr><td>Random account identifier created by the game. It is not a hardware or advertising ID.</td><td>Signing you in and keeping your progress</td><td>Contract, Art. 6(1)(b)</td></tr>
 <tr><td>Nickname, avatar number, date of your last nickname change</td><td>Showing you to opponents and in rankings</td><td>Contract, Art. 6(1)(b)</td></tr>
+<tr><td>Items you own and choose in the shop: emotes, board, drawing style and game theme</td><td>Showing the look you chose; opponents see your drawing style and the emotes you send</td><td>Contract, Art. 6(1)(b)</td></tr>
 <tr><td>Ranking points, wins, times of recent ranked matches against the same opponent, in-game limits</td><td>Rankings, matches and preventing point farming</td><td>Contract, Art. 6(1)(b); legitimate interest in fair play, Art. 6(1)(f)</td></tr>
 <tr><td>Groups you create or join, their names, group results and tournaments</td><td>Playing with friends</td><td>Contract, Art. 6(1)(b)</td></tr>
 <tr><td>Your friends list, invites you send and receive, and players you block</td><td>Inviting friends, adding them to groups and stopping unwanted invites</td><td>Contract, Art. 6(1)(b); for blocks, legitimate interest in protecting players, Art. 6(1)(f)</td></tr>
@@ -166,7 +167,7 @@ export const legal = {
 
 <h2>What is deleted</h2>
 <ul>
-<li>your account identifier, nickname and avatar,</li>
+<li>your account identifier, nickname, avatar and shop items,</li>
 <li>the link to your Google account,</li>
 <li>ranking points, wins and match history used by the ranking,</li>
 <li>your membership of groups, with your group points and tournament results,</li>
@@ -213,6 +214,7 @@ export const legal = {
 <tbody>
 <tr><td>Losowy identyfikator konta utworzony przez grę. Nie jest to identyfikator sprzętowy ani reklamowy.</td><td>Logowanie i zachowanie postępów</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
 <tr><td>Nick, numer awatara, data ostatniej zmiany nicku</td><td>Pokazanie Cię rywalom i w rankingach</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
+<tr><td>Posiadane i wybrane rzeczy ze sklepu: emotki, kartka, styl rysowania i motyw gry</td><td>Wygląd gry według Twojego wyboru; rywal widzi styl rysowania i wysłane emotki</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
 <tr><td>Punkty rankingu, wygrane, czas ostatnich meczów rankingowych z tym samym rywalem, limity w grze</td><td>Rankingi, mecze i ochrona przed nabijaniem punktów</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: uczciwa gra, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Grupy, które zakładasz lub do których dołączasz, ich nazwy, wyniki i turnieje</td><td>Gra ze znajomymi</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
 <tr><td>Lista znajomych, wysłane i otrzymane zaproszenia oraz zablokowani przez Ciebie gracze</td><td>Zapraszanie znajomych, dodawanie ich do grup i ochrona przed niechcianymi zaproszeniami</td><td>Umowa, art. 6 ust. 1 lit. b; przy blokadach uzasadniony interes: ochrona graczy, art. 6 ust. 1 lit. f</td></tr>
@@ -358,7 +360,7 @@ export const legal = {
 
 <h2>Co usuwamy</h2>
 <ul>
-<li>identyfikator konta, nick i awatar,</li>
+<li>identyfikator konta, nick, awatar i rzeczy ze sklepu,</li>
 <li>powiązanie z kontem Google,</li>
 <li>punkty rankingu, wygrane i historię meczów używaną przez ranking,</li>
 <li>członkostwo w grupach razem z punktami i wynikami turniejów,</li>
