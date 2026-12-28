@@ -27,7 +27,7 @@ export const legal = {
 <tr><td>Your friends list, invites you send and receive, and players you block</td><td>Inviting friends, adding them to groups and stopping unwanted invites</td><td>Contract, Art. 6(1)(b); for blocks, legitimate interest in protecting players, Art. 6(1)(f)</td></tr>
 <tr><td>Times and number of your taps during a match</td><td>Deciding the result and detecting cheating</td><td>Contract, Art. 6(1)(b); legitimate interest in fair play, Art. 6(1)(f)</td></tr>
 <tr><td>Google account identifier, only if you choose “Connect Google”</td><td>Recovering your profile on another phone</td><td>Contract, Art. 6(1)(b)</td></tr>
-<tr><td>Purchases, only if you buy something: product, purchase token and order number from Google Play, time, status (including refunds) and the profile that uses the purchase</td><td>Confirming and restoring purchases, handling refunds and complaints; preventing the same purchase from being used several times</td><td>Contract, Art. 6(1)(b); legitimate interest in preventing abuse and handling claims, Art. 6(1)(f)</td></tr>
+<tr><td>Purchases, only if you buy something: product, purchase token and order number from Google Play, time, status (including refunds) and the profile or group that uses the purchase</td><td>Confirming and restoring purchases, handling refunds and complaints; preventing the same purchase from being used several times</td><td>Contract, Art. 6(1)(b); legitimate interest in preventing abuse and handling claims, Art. 6(1)(f)</td></tr>
 <tr><td>IP address and technical connection data</td><td>Running and securing the server and this website</td><td>Legitimate interest in security, Art. 6(1)(f)</td></tr>
 <tr><td>Crash reports, only if you agree: error type and place in the code, game version, phone model, system version and technical state, game mode and screen, time, random identifiers of the installation, session and report</td><td>Finding and fixing errors in the game</td><td>Consent, Art. 6(1)(a)</td></tr>
 <tr><td>What you write to us by email</td><td>Answering you</td><td>Legitimate interest in handling requests, Art. 6(1)(f)</td></tr>
@@ -137,14 +137,16 @@ export const legal = {
 <p>Points, energy, avatars and other items in the game have no monetary value and cannot be exchanged for money. This does not limit your right to a refund for a purchase. The ranking is reset once a year.</p>
 
 <h2>7. Ads and purchases</h2>
-<p>The game may show ads outside matches. On Android you can remove them with a purchase.</p>
+<p>The game may show ads outside matches. On Android you can remove them with a purchase and buy more places for your group.</p>
 <ul>
-<li><strong>What you buy.</strong> “Remove ads” is a one-time purchase, not a subscription. It removes the ads in the menu, in the profile, while searching for an opponent and after a match. It gives no advantage in matches. If we add ads that you choose to watch for a reward, they will stay available to you.</li>
+<li><strong>“Remove ads”</strong> is a one-time purchase, not a subscription. It removes the ads in the menu, in the profile, while searching for an opponent and after a match. It gives no advantage in matches. If we add ads that you choose to watch for a reward, they will stay available to you.</li>
+<li><strong>“6 more places”</strong> adds 6 permanent places to one group. You can buy it many times, up to 100 players in a group, and it gives no advantage in matches. Any member can buy it. The places belong to the group, not to you: they stay when you leave, they cannot be moved to another group, and they disappear if the group is deleted. A tournament still has up to 10 players.</li>
+<li><strong>If the places cannot be added</strong>, for example because the group was deleted during the payment, you can use the purchase for another group you belong to. Google refunds a purchase that was not used within 3 days.</li>
 <li><strong>How long it works.</strong> For as long as we offer the game, with no time limit set in advance.</li>
 <li><strong>Price and payment.</strong> Google Play shows the full price before you buy and handles the payment. You buy from the seller named in the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>. We provide the content and are responsible for it working in the game.</li>
-<li><strong>Delivery.</strong> Ads disappear once Google confirms the payment and our server confirms the purchase, usually right away.</li>
-<li><strong>Your Google Play account.</strong> The purchase belongs to the Google Play account you used and works on one game profile at a time. After you change your phone or profile, choose “Restore purchases” in the shop. This moves the purchase to your current profile.</li>
-<li><strong>Refunds and withdrawal.</strong> Request a refund <a href="https://support.google.com/googleplay/answer/2479637">from Google</a>. Later than 48 hours after the purchase, you can also write to us. The Google Play Terms explain your right to withdraw from the contract and when you lose it. After a refund the ads come back.</li>
+<li><strong>Delivery.</strong> Ads disappear, or the places are added, once Google confirms the payment and our server confirms the purchase, usually right away.</li>
+<li><strong>Your Google Play account.</strong> “Remove ads” belongs to the Google Play account you used and works on one game profile at a time. After you change your phone or profile, choose “Restore purchases” in the shop. This moves the purchase to your current profile.</li>
+<li><strong>Refunds and withdrawal.</strong> Request a refund <a href="https://support.google.com/googleplay/answer/2479637">from Google</a>. Later than 48 hours after the purchase, you can also write to us. The Google Play Terms explain your right to withdraw from the contract and when you lose it. After a refund the ads come back, or the group loses the 6 places. Members who are already in the group stay, but nobody new can join until there is a free place.</li>
 <li><strong>Minors.</strong> If you are under 18, ask a parent or guardian for consent before you buy.</li>
 </ul>
 
@@ -186,7 +188,7 @@ export const legal = {
 <li>your membership of groups, with your group points and tournament results,</li>
 <li>your friends, invites and blocks; you also disappear from other players’ lists.</li>
 </ul>
-<p>Deleting the account does not refund purchases. The purchase stays with your Google Play account, so you can move it to a new profile with “Restore purchases” in the shop.</p>
+<p>Deleting the account does not refund purchases. Places you bought stay with the group. “Remove ads” stays with your Google Play account, so you can move it to a new profile with “Restore purchases” in the shop.</p>
 <p>If you own a group, another member becomes its owner. A group with no members left is deleted.</p>
 
 <h2>What may remain</h2>
@@ -235,7 +237,7 @@ export const legal = {
 <tr><td>Lista znajomych, wysłane i otrzymane zaproszenia oraz zablokowani przez Ciebie gracze</td><td>Zapraszanie znajomych, dodawanie ich do grup i ochrona przed niechcianymi zaproszeniami</td><td>Umowa, art. 6 ust. 1 lit. b; przy blokadach uzasadniony interes: ochrona graczy, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Czas i liczba tapnięć w trakcie meczu</td><td>Ustalenie wyniku i wykrywanie oszustw</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: uczciwa gra, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Identyfikator konta Google, tylko gdy wybierzesz „Connect Google”</td><td>Odzyskanie profilu na innym telefonie</td><td>Umowa, art. 6 ust. 1 lit. b</td></tr>
-<tr><td>Zakupy, tylko gdy coś kupisz: produkt, token zakupu i numer zamówienia z Google Play, czas, stan (także zwrot) i profil, który korzysta z zakupu</td><td>Potwierdzanie i przywracanie zakupów, obsługa zwrotów i reklamacji; ochrona przed wielokrotnym użyciem tego samego zakupu</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: ochrona przed nadużyciami i obsługa roszczeń, art. 6 ust. 1 lit. f</td></tr>
+<tr><td>Zakupy, tylko gdy coś kupisz: produkt, token zakupu i numer zamówienia z Google Play, czas, stan (także zwrot) oraz profil albo grupa, które korzystają z zakupu</td><td>Potwierdzanie i przywracanie zakupów, obsługa zwrotów i reklamacji; ochrona przed wielokrotnym użyciem tego samego zakupu</td><td>Umowa, art. 6 ust. 1 lit. b; uzasadniony interes: ochrona przed nadużyciami i obsługa roszczeń, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Adres IP i techniczne dane połączenia</td><td>Działanie i bezpieczeństwo serwera oraz tej strony</td><td>Uzasadniony interes: bezpieczeństwo, art. 6 ust. 1 lit. f</td></tr>
 <tr><td>Raporty awarii, tylko za Twoją zgodą: rodzaj błędu i miejsce w kodzie, wersja gry, model telefonu, wersja i stan techniczny systemu, tryb i ekran gry, czas, losowe identyfikatory instalacji, sesji i raportu</td><td>Znajdowanie i naprawianie błędów gry</td><td>Zgoda, art. 6 ust. 1 lit. a</td></tr>
 <tr><td>Treść e-maili, które do nas wysyłasz</td><td>Odpowiedź na wiadomość</td><td>Uzasadniony interes: obsługa zgłoszeń, art. 6 ust. 1 lit. f</td></tr>
@@ -345,14 +347,16 @@ export const legal = {
 <p>Punkty, energia, awatary i inne elementy gry nie mają wartości pieniężnej i nie można ich wymienić na pieniądze. Nie ogranicza to prawa do zwrotu pieniędzy za zakup. Ranking zerujemy raz w roku.</p>
 
 <h2>7. Reklamy i zakupy</h2>
-<p>Gra może pokazywać reklamy poza meczem. Na Androidzie możesz je usunąć za opłatą.</p>
+<p>Gra może pokazywać reklamy poza meczem. Na Androidzie możesz je usunąć za opłatą i dokupić miejsca w grupie.</p>
 <ul>
-<li><strong>Co kupujesz.</strong> „Remove ads” to zakup jednorazowy, a nie subskrypcja. Usuwa reklamy w menu, w profilu, przy szukaniu rywala i po meczu. Nie daje przewagi w meczach. Jeśli dodamy reklamy, które oglądasz z własnego wyboru za nagrodę, nadal będą dla Ciebie dostępne.</li>
+<li><strong>„Remove ads”</strong> to zakup jednorazowy, a nie subskrypcja. Usuwa reklamy w menu, w profilu, przy szukaniu rywala i po meczu. Nie daje przewagi w meczach. Jeśli dodamy reklamy, które oglądasz z własnego wyboru za nagrodę, nadal będą dla Ciebie dostępne.</li>
+<li><strong>„6 more places”</strong> dodaje jednej grupie 6 miejsc na stałe. Możesz kupić je wiele razy, do 100 graczy w grupie. Nie dają przewagi w meczach. Kupić może każdy członek grupy. Miejsca należą do grupy, a nie do Ciebie: zostają po Twoim odejściu, nie da się ich przenieść do innej grupy i znikają, gdy grupa zostanie skasowana. Turniej nadal ma do 10 graczy.</li>
+<li><strong>Jeśli miejsc nie da się dodać</strong>, na przykład dlatego, że grupę skasowano w trakcie płatności, możesz użyć zakupu w innej grupie, do której należysz. Zakup nieużyty w ciągu 3 dni zwraca Google.</li>
 <li><strong>Jak długo działa.</strong> Tak długo, jak oferujemy grę, bez z góry ustalonego terminu.</li>
 <li><strong>Cena i płatność.</strong> Pełną cenę pokazuje przed zakupem Google Play, które obsługuje też płatność. Kupujesz od sprzedawcy wskazanego w <a href="https://play.google.com/about/play-terms/">Warunkach korzystania z Google Play</a>. My dostarczamy treść i odpowiadamy za to, że działa w grze.</li>
-<li><strong>Dostarczenie.</strong> Reklamy znikają, gdy Google potwierdzi płatność, a nasz serwer zakup, zwykle od razu.</li>
-<li><strong>Konto Google Play.</strong> Zakup należy do konta Google Play, z którego go zrobiono, i działa na jednym profilu gry naraz. Po zmianie telefonu lub profilu wybierz w sklepie „Restore purchases”. Zakup przejdzie wtedy na obecny profil.</li>
-<li><strong>Zwroty i odstąpienie od umowy.</strong> O zwrot pieniędzy poproś <a href="https://support.google.com/googleplay/answer/2479637?hl=pl">Google</a>. Gdy od zakupu minęło ponad 48 godzin, możesz też napisać do nas. Prawo odstąpienia od umowy i sytuacje, w których je tracisz, opisują Warunki korzystania z Google Play. Po zwrocie pieniędzy reklamy wracają.</li>
+<li><strong>Dostarczenie.</strong> Reklamy znikają albo grupa dostaje miejsca, gdy Google potwierdzi płatność, a nasz serwer zakup, zwykle od razu.</li>
+<li><strong>Konto Google Play.</strong> „Remove ads” należy do konta Google Play, z którego go zrobiono, i działa na jednym profilu gry naraz. Po zmianie telefonu lub profilu wybierz w sklepie „Restore purchases”. Zakup przejdzie wtedy na obecny profil.</li>
+<li><strong>Zwroty i odstąpienie od umowy.</strong> O zwrot pieniędzy poproś <a href="https://support.google.com/googleplay/answer/2479637?hl=pl">Google</a>. Gdy od zakupu minęło ponad 48 godzin, możesz też napisać do nas. Prawo odstąpienia od umowy i sytuacje, w których je tracisz, opisują Warunki korzystania z Google Play. Po zwrocie pieniędzy reklamy wracają albo grupa traci 6 miejsc. Obecni członkowie zostają, ale nikt nowy nie dołączy, dopóki nie zwolni się miejsce.</li>
 <li><strong>Osoby niepełnoletnie.</strong> Jeśli nie masz 18 lat, przed zakupem poproś o zgodę rodzica lub opiekuna.</li>
 </ul>
 
@@ -394,7 +398,7 @@ export const legal = {
 <li>członkostwo w grupach razem z punktami i wynikami turniejów,</li>
 <li>znajomych, zaproszenia i blokady; znikasz też z list innych graczy.</li>
 </ul>
-<p>Usunięcie konta nie oznacza zwrotu pieniędzy za zakupy. Zakup zostaje przy Twoim koncie Google Play, więc przeniesiesz go na nowy profil przez „Restore purchases” w sklepie.</p>
+<p>Usunięcie konta nie oznacza zwrotu pieniędzy za zakupy. Kupione miejsca zostają w grupie. „Remove ads” zostaje przy Twoim koncie Google Play, więc przeniesiesz je na nowy profil przez „Restore purchases” w sklepie.</p>
 <p>Jeśli masz własną grupę, przejmuje ją inny członek. Grupa bez członków znika.</p>
 
 <h2>Co może zostać</h2>
