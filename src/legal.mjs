@@ -137,16 +137,17 @@ export const legal = {
 <p>Points, energy, avatars and other items in the game have no monetary value and cannot be exchanged for money. This does not limit your right to a refund for a purchase. The ranking is reset once a year.</p>
 
 <h2>7. Ads and purchases</h2>
-<p>The game may show ads outside matches. On Android you can remove them with a purchase and buy more places for your group.</p>
+<p>The game may show ads outside matches. On Android you can remove them with a purchase and buy more places for your group and style packs.</p>
 <ul>
 <li><strong>“Remove ads”</strong> is a one-time purchase, not a subscription. It removes the ads in the menu, in the profile, while searching for an opponent and after a match. It gives no advantage in matches. If we add ads that you choose to watch for a reward, they will stay available to you.</li>
+<li><strong>Style packs</strong> are one-time purchases that unlock avatars, emotes, boards, pens or themes for good. The shop shows what is in each pack. They only change how the game looks and give no advantage in matches.</li>
 <li><strong>“6 more places”</strong> adds 6 permanent places to one group. You can buy it many times, up to 100 players in a group, and it gives no advantage in matches. Any member can buy it. The places belong to the group, not to you: they stay when you leave, they cannot be moved to another group, and they disappear if the group is deleted. A tournament still has up to 10 players.</li>
 <li><strong>If the places cannot be added</strong>, for example because the group was deleted during the payment, you can use the purchase for another group you belong to. Google refunds a purchase that was not used within 3 days.</li>
 <li><strong>How long it works.</strong> For as long as we offer the game, with no time limit set in advance.</li>
 <li><strong>Price and payment.</strong> Google Play shows the full price before you buy and handles the payment. You buy from the seller named in the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>. We provide the content and are responsible for it working in the game.</li>
-<li><strong>Delivery.</strong> Ads disappear, or the places are added, once Google confirms the payment and our server confirms the purchase, usually right away.</li>
-<li><strong>Your Google Play account.</strong> “Remove ads” belongs to the Google Play account you used and works on one game profile at a time. After you change your phone or profile, choose “Restore purchases” in the shop. This moves the purchase to your current profile.</li>
-<li><strong>Refunds and withdrawal.</strong> Request a refund <a href="https://support.google.com/googleplay/answer/2479637">from Google</a>. Later than 48 hours after the purchase, you can also write to us. The Google Play Terms explain your right to withdraw from the contract and when you lose it. After a refund the ads come back, or the group loses the 6 places. Members who are already in the group stay, but nobody new can join until there is a free place.</li>
+<li><strong>Delivery.</strong> Ads disappear, the pack unlocks or the places are added once Google confirms the payment and our server confirms the purchase, usually right away.</li>
+<li><strong>Your Google Play account.</strong> “Remove ads” and style packs belong to the Google Play account you used and work on one game profile at a time. After you change your phone or profile, choose “Restore purchases” in the shop. This moves these purchases to your current profile.</li>
+<li><strong>Refunds and withdrawal.</strong> Request a refund <a href="https://support.google.com/googleplay/answer/2479637">from Google</a>. Later than 48 hours after the purchase, you can also write to us. The Google Play Terms explain your right to withdraw from the contract and when you lose it. After a refund the ads come back, the items from the pack are locked again or the group loses the 6 places. Members who are already in the group stay, but nobody new can join until there is a free place.</li>
 <li><strong>Minors.</strong> If you are under 18, ask a parent or guardian for consent before you buy.</li>
 </ul>
 
@@ -188,7 +189,7 @@ export const legal = {
 <li>your membership of groups, with your group points and tournament results,</li>
 <li>your friends, invites and blocks; you also disappear from other players’ lists.</li>
 </ul>
-<p>Deleting the account does not refund purchases. Places you bought stay with the group. “Remove ads” stays with your Google Play account, so you can move it to a new profile with “Restore purchases” in the shop.</p>
+<p>Deleting the account does not refund purchases. Places you bought stay with the group. “Remove ads” and style packs stay with your Google Play account, so you can move them to a new profile with “Restore purchases” in the shop.</p>
 <p>If you own a group, another member becomes its owner. A group with no members left is deleted.</p>
 
 <h2>What may remain</h2>
@@ -347,16 +348,17 @@ export const legal = {
 <p>Punkty, energia, awatary i inne elementy gry nie mają wartości pieniężnej i nie można ich wymienić na pieniądze. Nie ogranicza to prawa do zwrotu pieniędzy za zakup. Ranking zerujemy raz w roku.</p>
 
 <h2>7. Reklamy i zakupy</h2>
-<p>Gra może pokazywać reklamy poza meczem. Na Androidzie możesz je usunąć za opłatą i dokupić miejsca w grupie.</p>
+<p>Gra może pokazywać reklamy poza meczem. Na Androidzie możesz je usunąć za opłatą oraz dokupić miejsca w grupie i pakiety stylistyczne.</p>
 <ul>
 <li><strong>„Remove ads”</strong> to zakup jednorazowy, a nie subskrypcja. Usuwa reklamy w menu, w profilu, przy szukaniu rywala i po meczu. Nie daje przewagi w meczach. Jeśli dodamy reklamy, które oglądasz z własnego wyboru za nagrodę, nadal będą dla Ciebie dostępne.</li>
+<li><strong>Pakiety stylistyczne</strong> to zakupy jednorazowe, które na stałe odblokowują awatary, emotki, kartki, style rysowania albo motywy. Zawartość każdego pakietu pokazuje sklep. Zmieniają tylko wygląd gry i nie dają przewagi w meczach.</li>
 <li><strong>„6 more places”</strong> dodaje jednej grupie 6 miejsc na stałe. Możesz kupić je wiele razy, do 100 graczy w grupie. Nie dają przewagi w meczach. Kupić może każdy członek grupy. Miejsca należą do grupy, a nie do Ciebie: zostają po Twoim odejściu, nie da się ich przenieść do innej grupy i znikają, gdy grupa zostanie skasowana. Turniej nadal ma do 10 graczy.</li>
 <li><strong>Jeśli miejsc nie da się dodać</strong>, na przykład dlatego, że grupę skasowano w trakcie płatności, możesz użyć zakupu w innej grupie, do której należysz. Zakup nieużyty w ciągu 3 dni zwraca Google.</li>
 <li><strong>Jak długo działa.</strong> Tak długo, jak oferujemy grę, bez z góry ustalonego terminu.</li>
 <li><strong>Cena i płatność.</strong> Pełną cenę pokazuje przed zakupem Google Play, które obsługuje też płatność. Kupujesz od sprzedawcy wskazanego w <a href="https://play.google.com/about/play-terms/">Warunkach korzystania z Google Play</a>. My dostarczamy treść i odpowiadamy za to, że działa w grze.</li>
-<li><strong>Dostarczenie.</strong> Reklamy znikają albo grupa dostaje miejsca, gdy Google potwierdzi płatność, a nasz serwer zakup, zwykle od razu.</li>
-<li><strong>Konto Google Play.</strong> „Remove ads” należy do konta Google Play, z którego go zrobiono, i działa na jednym profilu gry naraz. Po zmianie telefonu lub profilu wybierz w sklepie „Restore purchases”. Zakup przejdzie wtedy na obecny profil.</li>
-<li><strong>Zwroty i odstąpienie od umowy.</strong> O zwrot pieniędzy poproś <a href="https://support.google.com/googleplay/answer/2479637?hl=pl">Google</a>. Gdy od zakupu minęło ponad 48 godzin, możesz też napisać do nas. Prawo odstąpienia od umowy i sytuacje, w których je tracisz, opisują Warunki korzystania z Google Play. Po zwrocie pieniędzy reklamy wracają albo grupa traci 6 miejsc. Obecni członkowie zostają, ale nikt nowy nie dołączy, dopóki nie zwolni się miejsce.</li>
+<li><strong>Dostarczenie.</strong> Reklamy znikają, pakiet się odblokowuje albo grupa dostaje miejsca, gdy Google potwierdzi płatność, a nasz serwer zakup, zwykle od razu.</li>
+<li><strong>Konto Google Play.</strong> „Remove ads” i pakiety stylistyczne należą do konta Google Play, z którego je kupiono, i działają na jednym profilu gry naraz. Po zmianie telefonu lub profilu wybierz w sklepie „Restore purchases”. Te zakupy przejdą wtedy na obecny profil.</li>
+<li><strong>Zwroty i odstąpienie od umowy.</strong> O zwrot pieniędzy poproś <a href="https://support.google.com/googleplay/answer/2479637?hl=pl">Google</a>. Gdy od zakupu minęło ponad 48 godzin, możesz też napisać do nas. Prawo odstąpienia od umowy i sytuacje, w których je tracisz, opisują Warunki korzystania z Google Play. Po zwrocie pieniędzy reklamy wracają, rzeczy z pakietu znów są zablokowane albo grupa traci 6 miejsc. Obecni członkowie zostają, ale nikt nowy nie dołączy, dopóki nie zwolni się miejsce.</li>
 <li><strong>Osoby niepełnoletnie.</strong> Jeśli nie masz 18 lat, przed zakupem poproś o zgodę rodzica lub opiekuna.</li>
 </ul>
 
@@ -398,7 +400,7 @@ export const legal = {
 <li>członkostwo w grupach razem z punktami i wynikami turniejów,</li>
 <li>znajomych, zaproszenia i blokady; znikasz też z list innych graczy.</li>
 </ul>
-<p>Usunięcie konta nie oznacza zwrotu pieniędzy za zakupy. Kupione miejsca zostają w grupie. „Remove ads” zostaje przy Twoim koncie Google Play, więc przeniesiesz je na nowy profil przez „Restore purchases” w sklepie.</p>
+<p>Usunięcie konta nie oznacza zwrotu pieniędzy za zakupy. Kupione miejsca zostają w grupie. „Remove ads” i pakiety stylistyczne zostają przy Twoim koncie Google Play, więc przeniesiesz je na nowy profil przez „Restore purchases” w sklepie.</p>
 <p>Jeśli masz własną grupę, przejmuje ją inny członek. Grupa bez członków znika.</p>
 
 <h2>Co może zostać</h2>
