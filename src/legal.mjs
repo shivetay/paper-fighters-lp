@@ -73,7 +73,7 @@ export const legal = {
 <ul>
 <li>Account data and results: until you delete the account. The game ranking is reset once a year.</li>
 <li>Friends and invites: until you or the other player remove them. Blocks: until you lift them by inviting that player. All of them also disappear when either of you deletes their account.</li>
-<li>Purchases: the link to your profile until you delete the account, move the purchase to another profile or get a refund. The purchase record itself stays without a link to your profile, so that you can restore the purchase and nobody can use it twice. We keep it for as long as we offer purchases in the game and as long as claims related to them are possible.</li>
+<li>Purchases: the link to your profile until you delete the account or move the purchase to another profile, also after a refund. The purchase record itself stays without a link to your profile, so that you can restore the purchase and nobody can use it twice. We keep it for as long as we offer purchases in the game and as long as claims related to them are possible.</li>
 <li>Server backups: we make an encrypted copy of the game data every night and delete it automatically after 30 days. Data you delete disappears from the backups within that time.</li>
 <li>Technical logs: for as long as needed to run and secure the server.</li>
 <li>Crash reports: Google keeps them with their identifiers for 90 days and then starts deleting them.</li>
@@ -281,7 +281,7 @@ export const legal = {
 <ul>
 <li>Dane konta i wyniki: do usunięcia konta. Ranking gry zerujemy raz w roku.</li>
 <li>Znajomi i zaproszenia: do usunięcia przez Ciebie lub drugiego gracza. Blokady: do chwili, gdy je zdejmiesz, zapraszając tego gracza. Wszystkie znikają też, gdy jedno z Was usunie konto.</li>
-<li>Zakupy: powiązanie z profilem do usunięcia konta, przeniesienia zakupu na inny profil albo zwrotu pieniędzy. Sam zapis zakupu zostaje bez powiązania z Twoim profilem, żeby dało się przywrócić zakup i żeby nikt nie użył go dwa razy. Trzymamy go tak długo, jak oferujemy zakupy w grze i jak długo możliwe są związane z nimi roszczenia.</li>
+<li>Zakupy: powiązanie z profilem do usunięcia konta albo przeniesienia zakupu na inny profil, także po zwrocie pieniędzy. Sam zapis zakupu zostaje bez powiązania z Twoim profilem, żeby dało się przywrócić zakup i żeby nikt nie użył go dwa razy. Trzymamy go tak długo, jak oferujemy zakupy w grze i jak długo możliwe są związane z nimi roszczenia.</li>
 <li>Kopie zapasowe serwera: co noc robimy zaszyfrowaną kopię danych gry i automatycznie kasujemy ją po 30 dniach. W tym czasie usunięte dane znikają także z kopii.</li>
 <li>Logi techniczne: tak długo, jak są potrzebne do działania i bezpieczeństwa serwera.</li>
 <li>Raporty awarii: Google przechowuje je razem z identyfikatorami przez 90 dni, a potem zaczyna je usuwać.</li>
