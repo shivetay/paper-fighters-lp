@@ -7,7 +7,7 @@ import { legal } from './src/legal.mjs';
 
 const OUT = 'dist';
 const ORIGIN = 'https://paperfighters.com';
-const EFFECTIVE = '2026-12-27';
+const EFFECTIVE = '2026-12-28';
 const LEGAL_PAGES = ['privacy', 'terms', 'delete-account', 'contact'];
 
 const ui = {
