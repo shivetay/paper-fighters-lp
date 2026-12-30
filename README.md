@@ -10,6 +10,7 @@ Statyczny HTML bez zależności: `build.mjs` składa strony z `src/` do `dist/`.
 | Regulamin | `/terms` | `/pl/terms` |
 | Usuwanie konta | `/delete-account` | `/pl/delete-account` |
 | Kontakt | `/contact` | `/pl/contact` |
+| Wyzwanie z linku | `/c/<kod>` (z krótką instrukcją po polsku) | |
 
 ## Dane wydawcy (`.env`, poza gitem)
 
@@ -19,6 +20,7 @@ Statyczny HTML bez zależności: `build.mjs` składa strony z `src/` do `dist/`.
 | `LEGAL_CONTROLLER_ADDRESS` | adres korespondencyjny |
 | `LEGAL_CONTACT_EMAIL` | e-mail kontaktowy |
 | `ADMOB_PUBLISHER_ID` | `pub-…` z AdMob; dopiero z nią powstaje `/app-ads.txt` |
+| `ANDROID_CERT_SHA256` | odciski SHA-256 z Play Console → Podpisywanie aplikacji (wszystkie klucze podpisywania aplikacji, po przecinku); dopiero z nimi powstaje `/.well-known/assetlinks.json`, dzięki któremu linki `/c/` otwierają się w grze |
 
 Bez trzech pierwszych build się nie uda. Wartości ze spacjami wpisuj w cudzysłowie.
 
