@@ -126,6 +126,23 @@ section { padding: 3rem 0; }
 .ink-blue { color: var(--blue); }
 .ink-red { color: var(--red); }
 
+/* Wyzwanie z linku */
+.challenge .label { font-family: var(--hand); font-size: 1.25rem; color: var(--pencil); margin: 0; }
+.code { font-family: var(--hand); font-size: clamp(2.75rem, 14vw, 4rem); line-height: 1.1; color: var(--blue); user-select: all; }
+.store {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.25rem 1.25rem;
+  font-family: var(--hand);
+  font-size: 1.35rem;
+  color: #fff;
+  background: var(--blue);
+  border-radius: 0.375rem;
+  text-decoration: none;
+}
+.challenge section { padding: 0; }
+
 /* Strony prawne */
 article { max-width: 44rem; padding: 1.5rem 0 3rem; overflow-wrap: break-word; }
 article h1 { font-size: clamp(2.25rem, 7vw, 3.25rem); }
